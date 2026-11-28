@@ -324,8 +324,8 @@ def render_faq(faq, u):
 
 
 CVB = {
-    "es": dict(title="Descargar CV", intro="Se descargará con la selección predeterminada: formación, experiencia y habilidades de ingeniería de datos.", advanced="Configuración avanzada", edu="Educación", exp="Experiencia", skills="Habilidades", proj="Proyectos", gen="Descargar CV", cancel="Cancelar", close="Cerrar", profile="Perfil profesional", contact="Contacto", blocked="Permite las ventanas emergentes para descargar el CV.", achievement_prefix="Logro: "),
-    "en": dict(title="Download CV", intro="It will download with the default selection: education, experience and data engineering skills.", advanced="Advanced settings", edu="Education", exp="Experience", skills="Skills", proj="Projects", gen="Download CV", cancel="Cancel", close="Close", profile="Professional profile", contact="Contact", blocked="Allow pop-ups to download the CV.", achievement_prefix="Achievement: "),
+    "es": dict(title="Descargar CV", intro="Se descargará con la selección predeterminada: formación, experiencia y habilidades de ingeniería de datos.", advanced="Configuración avanzada", edu="Educación", exp="Experiencia", skills="Habilidades", proj="Proyectos", gen="Descargar CV", cancel="Cancelar", close="Cerrar", profile="Perfil profesional", contact="Contacto", blocked="Permite las ventanas emergentes para descargar el CV.", verify="Verificar certificado", achievement_prefix="Logro: "),
+    "en": dict(title="Download CV", intro="It will download with the default selection: education, experience and data engineering skills.", advanced="Advanced settings", edu="Education", exp="Experience", skills="Skills", proj="Projects", gen="Download CV", cancel="Cancel", close="Close", profile="Professional profile", contact="Contact", blocked="Allow pop-ups to download the CV.", verify="Verify certificate", achievement_prefix="Achievement: "),
 }
 # grupos de habilidades y proyectos que aparecen marcados por defecto (enfoque: ingeniería de datos)
 CVB_EDU_DEFAULT = {0, 1, 2, 4, 6}  # Maestría, Ingeniería, Platzi ingeniero de datos, Bootcamp IA, Ciberseguridad estratégica
@@ -340,7 +340,7 @@ def cv_builder_html(prof, L, root):
         "lang": L, "labels": c,
         "name": prof["name"], "headline": prof["headline"], "summary": prof["summary"],
         "contact": [prof.get("email", ""), prof.get("phone_display", ""), prof.get("portfolio", ""), prof.get("linkedin", ""), prof.get("github", "")],
-        "education": [{"id": f"e{i}", "title": x["title"], "meta": x.get("meta", ""), "checked": i in CVB_EDU_DEFAULT} for i, x in enumerate(prof["education"])],
+        "education": [{"id": f"e{i}", "title": x["title"], "meta": x.get("meta", ""), "url": x.get("url", ""), "checked": i in CVB_EDU_DEFAULT} for i, x in enumerate(prof["education"])],
         "experience": [{"id": f"x{i}", "role": x["role"], "company": x["company"], "period": x.get("period", ""), "text": x.get("text", ""), "achievement": x.get("achievement", ""), "checked": x["company"].startswith("JS Soluciones")} for i, x in enumerate(prof["experience"])],
         "skills": [{"id": f"s{i}", "title": s["title"], "items": s["items"], "checked": i in CVB_SKILL_DEFAULT} for i, s in enumerate(prof["skills"])],
         "projects": [{"id": f"p{i}", "title": localize(x, L)["title"], "description": localize(x, L).get("description", ""), "link": x.get("link", "") if x.get("link", "").startswith("https://") and "wa.me" not in x.get("link", "") else "", "checked": x["title"].startswith(CVB_PROJECT_DEFAULT)} for i, x in enumerate(proj_src)],
@@ -522,7 +522,7 @@ def main():
 
     # --- SEO
     today = datetime.date.today().isoformat()
-    (GOLD / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {site}sitemap.xml\n", encoding="utf-8")
+    (GOLD / "robots.txt").write_text(f"User-agent: *\nAllow: /\nDisallow: /personal/\nSitemap: {site}sitemap.xml\n", encoding="utf-8")
     alt = (f'<xhtml:link rel="alternate" hreflang="es" href="{site}"/><xhtml:link rel="alternate" hreflang="en" href="{site}en/"/>')
     (GOLD / "sitemap.xml").write_text(
         '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n'

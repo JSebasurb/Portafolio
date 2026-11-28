@@ -65,7 +65,7 @@
     SECTIONS.forEach(function (s) { ch[s.key] = picked(s.key); });
     var contact = D.contact.filter(function (x) { return x; }).map(linkOf).join(' · ');
     var edu = ch.education.map(function (id) { var x = item('education', id);
-      return '<div class="it"><b>' + esc(x.title) + '</b>' + (x.meta ? ' <span class="m">· ' + esc(x.meta) + '</span>' : '') + '</div>';
+      return '<div class="it"><b>' + esc(x.title) + '</b>' + (x.meta ? ' <span class="m">· ' + esc(x.meta) + '</span>' : '') + (x.url ? ' · <a href="' + esc(x.url) + '">' + esc(L.verify) + '</a>' : '') + '</div>';
     }).join('');
     var exp = ch.experience.map(function (id) { var x = item('experience', id);
       return '<div class="it"><b>' + esc(x.role) + '</b><div class="m">' + esc(x.company) + (x.period ? ' · ' + esc(x.period) : '') + '</div>'

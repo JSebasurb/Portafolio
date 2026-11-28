@@ -73,7 +73,8 @@ def build():
     st += h2(LB["edu"])
     CV_EDU_KEYS = ("Maestría", "Master", "Ingeniería", "Industrial Automation", "Ruta Data Engineer", "Data Engineer career", "Bootcamp de IA", "AI Bootcamp", "Ciberseguridad", "Strategic cybersecurity")
     for x in [e_ for e_ in P["education"] if e_["title"].startswith(CV_EDU_KEYS)]:
-        blk = [Paragraph(f'{e(x["title"])}', S["role"])] + ([Paragraph(e(x["meta"]), S["meta"])] if x.get("meta") else [])
+        _vl = (f' · <link href="{x["url"]}" color="#0a84ff">' + ("verificar" if not LB["exp"].startswith("Professional") else "verify") + "</link>") if x.get("url") else ""
+        blk = [Paragraph(f'{e(x["title"])}', S["role"])] + ([Paragraph(e(x["meta"]) + _vl, S["meta"])] if x.get("meta") else ([Paragraph(_vl.lstrip(" ·"), S["meta"])] if _vl else []))
         if x["text"]:
             _lnk = (f' <link href="{x["url"]}" color="#0a84ff">' + ("Platzi profile" if LB["exp"].startswith("Professional") else "perfil en Platzi") + "</link>") if x.get("url") else ""
             blk.append(li(e(x["text"]) + _lnk))

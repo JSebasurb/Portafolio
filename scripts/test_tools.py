@@ -102,6 +102,36 @@ def test_qr(b):
     check("QR: el código se lee con OpenCV y devuelve el enlace exacto", leido == texto)
     pg.close()
 
+def test_cv_predeterminado(b):
+    """El CV que descarga el sitio (selección predeterminada) cabe en una hoja y conserva sus enlaces."""
+    import io
+    pg = b.new_page(viewport={"width": 1100, "height": 900})
+    errors = []
+    pg.on("pageerror", lambda e: errors.append(str(e)))
+    pg.goto((TOOLS.parents[1] / "index.html").as_uri() + "#perfil")
+    pg.wait_for_timeout(500)
+    pg.click("#cvOpen")
+    pg.wait_for_timeout(200)
+    with pg.expect_popup() as pop:
+        pg.click("#cvGen")
+    w = pop.value
+    w.wait_for_load_state()
+    w.wait_for_timeout(300)
+    data = w.pdf(format="A4", prefer_css_page_size=True)
+    import pypdf
+    reader = pypdf.PdfReader(io.BytesIO(data))
+    check("CV: la selección predeterminada cabe en una hoja", len(reader.pages) == 1)
+    links = []
+    for page in reader.pages:
+        for a in page.get("/Annots") or []:
+            o = a.get_object()
+            if o.get("/Subtype") == "/Link" and "/A" in o and "/URI" in o["/A"]:
+                links.append(str(o["/A"]["/URI"]))
+    check(f"CV: conserva enlaces clicables ({len(links)} encontrados)", len(links) >= 5)
+    check("CV: sin errores de JavaScript", not errors)
+    pg.close()
+
+
 def main():
     with sync_playwright() as p:
         b = p.chromium.launch()
@@ -110,6 +140,7 @@ def main():
         test_contrasenas(b)
         test_tablero(b)
         test_qr(b)
+        test_cv_predeterminado(b)
         b.close()
     if fails:
         print(f"\n{len(fails)} prueba(s) fallida(s)")
