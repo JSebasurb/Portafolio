@@ -30,10 +30,10 @@ S = {
     "name": ParagraphStyle("name", fontName="Helvetica-Bold", fontSize=20, leading=23, textColor=DARK),
     "head": ParagraphStyle("head", fontName="Helvetica-Bold", fontSize=10.5, leading=13, textColor=BLUE),
     "contact": ParagraphStyle("contact", fontName="Helvetica", fontSize=8.6, leading=11.5, textColor=GRAY),
-    "h2": ParagraphStyle("h2", fontName="Helvetica-Bold", fontSize=10.5, leading=13, textColor=BLUE, spaceBefore=6, spaceAfter=1),
+    "h2": ParagraphStyle("h2", fontName="Helvetica-Bold", fontSize=10.5, leading=13, textColor=BLUE, spaceBefore=4, spaceAfter=0),
     "body": ParagraphStyle("body", fontName="Helvetica", fontSize=8.6, leading=10.9, textColor=DARK),
-    "role": ParagraphStyle("role", fontName="Helvetica-Bold", fontSize=9.2, leading=11.5, textColor=DARK, spaceBefore=2),
-    "meta": ParagraphStyle("meta", fontName="Helvetica-Oblique", fontSize=8.4, leading=11, textColor=GRAY),
+    "role": ParagraphStyle("role", fontName="Helvetica-Bold", fontSize=9.2, leading=11, textColor=DARK, spaceBefore=0),
+    "meta": ParagraphStyle("meta", fontName="Helvetica-Oblique", fontSize=8.4, leading=10, textColor=GRAY),
     "li": ParagraphStyle("li", fontName="Helvetica", fontSize=8.6, leading=10.9, leftIndent=10, bulletIndent=1, textColor=DARK),
 }
 
@@ -71,7 +71,8 @@ def build():
             items.append(li(f'<b>{LB["impact"]}</b> {e(x["impact"])}'))
         st.append(KeepTogether(items))
     st += h2(LB["edu"])
-    for x in P["education"]:
+    CV_EDU_KEYS = ("Maestría", "Master", "Ingeniería", "Industrial Automation", "Ruta Data Engineer", "Data Engineer career", "Bootcamp de IA", "AI Bootcamp", "Ciberseguridad", "Strategic cybersecurity")
+    for x in [e_ for e_ in P["education"] if e_["title"].startswith(CV_EDU_KEYS)]:
         blk = [Paragraph(f'{e(x["title"])}', S["role"])] + ([Paragraph(e(x["meta"]), S["meta"])] if x.get("meta") else [])
         if x["text"]:
             _lnk = (f' <link href="{x["url"]}" color="#0a84ff">' + ("Platzi profile" if LB["exp"].startswith("Professional") else "perfil en Platzi") + "</link>") if x.get("url") else ""
