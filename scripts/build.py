@@ -497,6 +497,9 @@ def main():
     # --- página personal (sin enlace en el menú, protegida con contraseña en el cliente)
     if (SILVER / "personal").exists():
         shutil.copytree(SILVER / "personal", GOLD / "personal", dirs_exist_ok=True)
+        _pp = GOLD / "personal" / "index.html"
+        _html = _pp.read_text(encoding="utf-8").replace("{{CV_BUILDER}}", cv_builder_html(jl("profile.json"), "es", "../"))
+        _pp.write_text(_html, encoding="utf-8")
 
     # --- iconos y logos (subcarpetas de assets/img)
     for sub in ("social", "ai", "3d"):

@@ -37,6 +37,7 @@ iframe{width:100%;height:78vh;min-height:480px;border:1px solid var(--line);bord
   <div id="inside" hidden>
     <div class="top"><p style="margin:0">Área personal</p><button class="ghost" id="out" type="button">Salir</button></div>
     <h2 style="font-size:1.05rem;margin:18px 0 6px">Gestión de CV</h2>
+    <p style="margin:6px 0 12px"><button class="pill" id="cvOpen" type="button">Crear CV personalizado</button></p>
     <div id="cvMgr"></div>
     <div class="top" style="margin-top:22px"><h2 style="font-size:1.05rem;margin:0">Bitácora</h2><a class="pill-link" href="https://jsebasurb.github.io/bitacora/" target="_blank" rel="noopener">Abrir bitácora ↗</a></div>
     <iframe id="frm" title="Bitácora personal" referrerpolicy="no-referrer"></iframe>
@@ -71,5 +72,6 @@ iframe{width:100%;height:78vh;min-height:480px;border:1px solid var(--line);bord
   if(sessionStorage.getItem("personal.ok")==="1") show(true);
 })();
 </script>
+{{CV_BUILDER}}
 </body>
 </html>

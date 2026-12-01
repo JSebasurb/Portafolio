@@ -4,20 +4,27 @@
     "area": "Ingeniería y automatización",
     "name": "Automatización industrial · base",
     "desc": "Base para cargos de ingeniería y automatización: PLC, CNC, robótica, IoT y procesos de planta.",
-    "sha1": "4dd7d97f25d3084bcd7d931484f3f3cd5e472860"
+    "sha1": "6209d28a881fcd5b1dacb2ef07e4333ec7694616"
   },
   {
     "file": "cv-base-marketing-ventas.pdf",
     "area": "Ventas y marketing digital",
     "name": "Ventas consultivas · base",
     "desc": "Base para cargos comerciales y de soluciones digitales: ventas consultivas, canal web con chatbot y servicios.",
-    "sha1": "94b5433392b143736e4dc3c5f045011738c2fe1e"
+    "sha1": "8660ed223fcc76dd9ca608dd419b47221dbc29d2"
   },
   {
     "file": "cv-base-datos-ia.pdf",
     "area": "Datos e IA",
     "name": "Machine Learning y datos · base",
     "desc": "Base para ciencia de datos e IA: Machine Learning, ETL, AWS y dashboards.",
-    "sha1": "98b062d275f0302abd63b4c15293ae6a7b77c239"
+    "sha1": "0c6a60b4b027db3acca3a519d6ccf83c2813a5ae"
+  },
+  {
+    "file": "cv-base-dt.pdf",
+    "area": "Ingeniería de software y datos",
+    "name": "Software, datos e IA · base (CV DT)",
+    "desc": "Versión de CV con enfoque Forward Deployed Engineer: software, datos, IA y automatización.",
+    "sha1": "df133b69f278b39b1c2bba07939a3aeb25e0d8ab"
   }
 ]
