@@ -541,7 +541,10 @@ def main():
             html = html.replace(k, v)
         # Carga diferida: las imágenes fuera de la primera pantalla no bloquean la carga; el logo se queda inmediato
         out = GOLD / "index.html" if L == "es" else GOLD / "en" / "index.html"
-        from PIL import Image as _PIL
+        try:
+            from PIL import Image as _PIL
+        except ImportError:  # sin Pillow el build sigue; solo no agrega medidas a las imágenes
+            _PIL = None
         _dim_cache = {}
         def _dims(src):
             if src in _dim_cache: return _dim_cache[src]
@@ -550,6 +553,7 @@ def main():
                 with _PIL.open(p) as im: d = im.size
             except Exception:
                 d = None
+            if _PIL is None: d = None
             _dim_cache[src] = d
             return d
         def _lazy(m):

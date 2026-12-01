@@ -25,6 +25,8 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - name: Instalar dependencias de build
+        run: pip install pillow
       - name: Build (silver -> gold)
         run: python scripts/build.py
       - name: Revisar accesibilidad y consistencia
