@@ -43,7 +43,7 @@
     <button role="tab" data-t="contacto">Contacto</button>
   </div><button class="tnav next" type="button" aria-label="Más pestañas" hidden>›</button></div>
   <a class="lang" id="langBtn" href="{{ALT_URL}}" data-base="{{ALT_URL}}" hreflang="{{ALT_CODE}}" lang="{{ALT_CODE}}" aria-label="{{ALT_ARIA}}" title="{{ALT_ARIA}}">{{ALT_LABEL}}</a>
-  <button class="tbtn" id="themeBtn" type="button" aria-label="Cambiar entre modo claro y oscuro" title="Modo claro/oscuro">🌓</button>
+  <button class="tbtn" id="themeBtn" type="button" aria-label="Cambiar entre modo claro y oscuro" title="Modo claro/oscuro"></button>
 </div></div>
 
 <div class="hero">
@@ -107,10 +107,10 @@
   <h2>Personalización que se siente única.</h2>
   <p class="sub">Estampados de alta definición sobre aluminio y vidrio. Impresión 3D para cualquier idea.</p>
   <div class="bento">
-    <div class="tile rv"><div><div class="ico">🔑</div><h3>Llaveros estampados</h3><p>Tu foto, nombre o logo sobre llaveros con lámina de aluminio. Colores vivos y muy resistentes.</p></div><div class="from">Desde <b>$8.000</b></div></div>
-    <div class="tile rv"><div><div class="ico">📱</div><h3>Estuches en aluminio</h3><p>Estampado a todo color sobre lámina de aluminio. Acabado brillante y duradero.</p></div><div class="from">Desde <b>$35.000</b></div></div>
-    <div class="tile rv"><div><div class="ico">🔮</div><h3>Estuches en vidrio</h3><p>Estampado sobre vidrio con efecto espejo y una profundidad de color increíble.</p></div><div class="from">Desde <b>$40.000</b></div></div>
-    <div class="tile dark rv"><div><div class="ico">🧊</div><h3>Impresión 3D</h3><p>Prototipos, repuestos, figuras y piezas funcionales en PLA.</p></div><div class="from" style="color:#a1a1a6">Cotiza tu <b style="color:#fff">pieza</b> · <button class="link" data-go="imp3d" style="padding:0;color:#2dd4bf">Ver más ›</button></div></div>
+    <div class="tile rv"><div><div class="ico"><img class="ico3d" src="{{ROOT}}assets/img/3d/3d-01.png" alt="" width="36" height="36"></div><h3>Llaveros estampados</h3><p>Tu foto, nombre o logo sobre llaveros con lámina de aluminio. Colores vivos y muy resistentes.</p></div><div class="from">Desde <b>$8.000</b></div></div>
+    <div class="tile rv"><div><div class="ico"><img class="ico3d" src="{{ROOT}}assets/img/3d/3d-16.png" alt="" width="36" height="36"></div><h3>Estuches en aluminio</h3><p>Estampado a todo color sobre lámina de aluminio. Acabado brillante y duradero.</p></div><div class="from">Desde <b>$35.000</b></div></div>
+    <div class="tile rv"><div><div class="ico"><img class="ico3d" src="{{ROOT}}assets/img/3d/3d-19.png" alt="" width="36" height="36"></div><h3>Estuches en vidrio</h3><p>Estampado sobre vidrio con efecto espejo y una profundidad de color increíble.</p></div><div class="from">Desde <b>$40.000</b></div></div>
+    <div class="tile dark rv"><div><div class="ico"><img class="ico3d" src="{{ROOT}}assets/img/3d/3d-11.png" alt="" width="36" height="36"></div><h3>Impresión 3D</h3><p>Prototipos, repuestos, figuras y piezas funcionales en PLA.</p></div><div class="from" style="color:#a1a1a6">Cotiza tu <b style="color:#fff">pieza</b> · <button class="link" data-go="imp3d" style="padding:0;color:#2dd4bf">Ver más ›</button></div></div>
   </div>
 
   {{CATALOG_SECTION}}
@@ -122,7 +122,7 @@
       <h3>Tu diseño</h3>
       <div class="f"><label>PRODUCTO</label><div class="seg" id="prodC"><button class="on" data-v="key">Llavero</button><button data-v="case">Aluminio</button><button data-v="glass">Vidrio</button></div></div>
       <div class="f"><label>TEXTO</label><input type="text" id="txt" maxlength="16" value="Tu nombre" autocomplete="off"></div>
-      <div class="f"><label>ÍCONO</label><div class="dots emo" id="emC"><button class="on">⭐</button><button>❤️</button><button>🐾</button><button>⚽</button><button>🎮</button><button>🌸</button></div></div>
+      <div class="f"><label>ÍCONO</label><div class="dots emo" id="emC"><button class="on" aria-label="Estrella">★</button><button aria-label="Corazón">♥</button><button aria-label="Trébol">♣</button><button aria-label="Círculo">●</button><button aria-label="Cuadrado">■</button><button aria-label="Flor">✿</button></div></div>
       <div class="f"><label>TU IMAGEN (OPCIONAL)</label><div class="rd-bar" style="margin-bottom:6px"><label class="mini" for="imgIn">Elegir imagen<input type="file" id="imgIn" accept="image/*" hidden></label><button class="mini" type="button" id="imgClr" hidden>Quitar</button></div><small class="hint">Tu imagen se queda en tu dispositivo. Adjúntala en WhatsApp al hacer el pedido.</small></div>
       <div class="f two"><div><label>CANTIDAD</label><input type="number" id="qty" min="1" max="999" value="1" inputmode="numeric"></div><div id="modelF" hidden><label>MODELO DE CELULAR</label><input id="model" maxlength="40" placeholder="Ej. iPhone 15 Pro" autocomplete="off"></div></div>
       <div class="f"><label>COLOR</label><div class="dots" id="colC">
@@ -133,23 +133,23 @@
         <button aria-label="Color gris" style="background:linear-gradient(135deg,#48484a,#1c1c1e)" data-v="linear-gradient(135deg,#48484a,#1c1c1e)"></button></div></div>
       <button class="pill" id="order">Pedir por WhatsApp</button>
     </div>
-    <div class="stage"><div class="dwrap" id="wrap"><div class="ring" id="ring"></div><div class="prod key" id="prod"><div class="em" id="pem">⭐</div><div class="tx" id="ptx">Tu nombre</div></div></div></div>
+    <div class="stage"><div class="dwrap" id="wrap"><div class="ring" id="ring"></div><div class="prod key" id="prod"><div class="em" id="pem"></div><div class="tx" id="ptx">Tu nombre</div></div></div></div>
   </div>
 
   <h2>Ideas para cada ocasión.</h2>
   <p class="sub">Llaveros y estuches que dicen algo de quien los lleva.</p>
   <div class="bento ideas">
-    <div class="tile rv"><div><div class="ico">💞</div><h3>Parejas</h3><p>Un regalo con su foto o una ilustración de los dos.</p></div><button class="link idea-go" data-msg="Hola, quiero un llavero o estuche para parejas">Pedir ›</button></div>
-    <div class="tile rv"><div><div class="ico">🐾</div><h3>Mascotas</h3><p>Tu perro o gato en un llavero que llevas a todas partes.</p></div><button class="link idea-go" data-msg="Hola, quiero un llavero o estuche con mi mascota">Pedir ›</button></div>
-    <div class="tile rv"><div><div class="ico">🏢</div><h3>Negocios y marcas</h3><p>Tu logo o mascota de marca en llaveros y estuches para clientes y equipo.</p></div><button class="link idea-go" data-msg="Hola, quiero llaveros o estuches con el logo de mi negocio">Pedir ›</button></div>
-    <div class="tile rv"><div><div class="ico">🎉</div><h3>Eventos y cumpleaños</h3><p>Recordatorios únicos para tus invitados. Pregunta por varias unidades.</p></div><button class="link idea-go" data-msg="Hola, quiero cotizar varias unidades para un evento">Pedir ›</button></div>
+    <div class="tile rv"><div><div class="ico"><img class="ico3d" src="{{ROOT}}assets/img/3d/3d-06.png" alt="" width="36" height="36"></div><h3>Parejas</h3><p>Un regalo con su foto o una ilustración de los dos.</p></div><button class="link idea-go" data-msg="Hola, quiero un llavero o estuche para parejas">Pedir ›</button></div>
+    <div class="tile rv"><div><div class="ico"><img class="ico3d" src="{{ROOT}}assets/img/3d/3d-00.png" alt="" width="36" height="36"></div><h3>Mascotas</h3><p>Tu perro o gato en un llavero que llevas a todas partes.</p></div><button class="link idea-go" data-msg="Hola, quiero un llavero o estuche con mi mascota">Pedir ›</button></div>
+    <div class="tile rv"><div><div class="ico"><img class="ico3d" src="{{ROOT}}assets/img/3d/3d-07.png" alt="" width="36" height="36"></div><h3>Negocios y marcas</h3><p>Tu logo o mascota de marca en llaveros y estuches para clientes y equipo.</p></div><button class="link idea-go" data-msg="Hola, quiero llaveros o estuches con el logo de mi negocio">Pedir ›</button></div>
+    <div class="tile rv"><div><div class="ico"><img class="ico3d" src="{{ROOT}}assets/img/3d/3d-19.png" alt="" width="36" height="36"></div><h3>Eventos y cumpleaños</h3><p>Recordatorios únicos para tus invitados. Pregunta por varias unidades.</p></div><button class="link idea-go" data-msg="Hola, quiero cotizar varias unidades para un evento">Pedir ›</button></div>
   </div>
 
   <h2>Pedir es fácil.</h2>
   <div class="bento steps">
-    <div class="tile rv"><div><div class="ico">1</div><h3>Elige</h3><p>Escoge un diseño del catálogo o crea el tuyo en el diseñador.</p></div></div>
-    <div class="tile rv"><div><div class="ico">2</div><h3>Envía tu imagen</h3><p>Pulsa pedir por WhatsApp y adjunta tu foto, logo o idea.</p></div></div>
-    <div class="tile rv"><div><div class="ico">3</div><h3>Confirmamos</h3><p>Revisamos los detalles, el modelo de celular y te enviamos la cotización.</p></div></div>
+    <div class="tile rv"><div><div class="ico"><img class="ico3d" src="{{ROOT}}assets/img/3d/3d-09.png" alt="" width="36" height="36"></div><h3>Elige</h3><p>Escoge un diseño del catálogo o crea el tuyo en el diseñador.</p></div></div>
+    <div class="tile rv"><div><div class="ico"><img class="ico3d" src="{{ROOT}}assets/img/3d/3d-08.png" alt="" width="36" height="36"></div><h3>Envía tu imagen</h3><p>Pulsa pedir por WhatsApp y adjunta tu foto, logo o idea.</p></div></div>
+    <div class="tile rv"><div><div class="ico"><img class="ico3d" src="{{ROOT}}assets/img/3d/3d-17.png" alt="" width="36" height="36"></div><h3>Confirmamos</h3><p>Revisamos los detalles, el modelo de celular y te enviamos la cotización.</p></div></div>
   </div>
   <p class="sub" style="margin-top:22px">¿Regalos, eventos o tu empresa? Pregunta por pedidos de varias unidades.</p>
 </section>
@@ -158,16 +158,16 @@
   <h2>Tu negocio, en piloto automático.</h2>
   <p class="sub">Conecta tus herramientas y deja que los procesos trabajen por ti.</p>
   <div class="flow">
-    <div class="node"><i>💬</i>Cliente</div><div class="wire"></div>
-    <div class="node"><i>⚙️</i>n8n</div><div class="wire"></div>
-    <div class="node"><i>🤖</i>IA</div><div class="wire"></div>
-    <div class="node"><i>📊</i>CRM</div>
+    <div class="node"><i><img class="ico3d" src="{{ROOT}}assets/img/3d/3d-05.png" alt="" width="40" height="40"></i>Cliente</div><div class="wire"></div>
+    <div class="node"><i><img class="ico3d" src="{{ROOT}}assets/img/3d/3d-01.png" alt="" width="40" height="40"></i>n8n</div><div class="wire"></div>
+    <div class="node"><i><img class="ico3d" src="{{ROOT}}assets/img/3d/3d-02.png" alt="" width="40" height="40"></i>IA</div><div class="wire"></div>
+    <div class="node"><i><img class="ico3d" src="{{ROOT}}assets/img/3d/3d-07.png" alt="" width="40" height="40"></i>CRM</div>
   </div>
   <div class="bento">
-    <div class="tile rv"><div><div class="ico">🔗</div><h3>Flujos con n8n</h3><p>Conectamos WhatsApp, Google Sheets, CRM, correo y tiendas en flujos automáticos.</p></div></div>
-    <div class="tile rv"><div><div class="ico">🧩</div><h3>Automatización de apps</h3><p>Integraciones por API, bots, reportes automáticos y sincronización de datos.</p></div></div>
-    <div class="tile rv"><div><div class="ico">📣</div><h3>Marketing digital</h3><p>Redes sociales, captación de clientes, embudos, campañas y mensajes automáticos.</p></div></div>
-    <div class="tile dark rv"><div><div class="ico">🛎️</div><h3>Chatbots 24/7</h3><p>Atención, agendamiento y seguimiento de clientes sin intervención manual.</p></div></div>
+    <div class="tile rv"><div><div class="ico"><img src="{{ROOT}}assets/img/ai/icon-08.png" alt="" width="30" height="30"></div><h3>Flujos con n8n</h3><p>Conectamos WhatsApp, Google Sheets, CRM, correo y tiendas en flujos automáticos.</p></div></div>
+    <div class="tile rv"><div><div class="ico"><img src="{{ROOT}}assets/img/ai/icon-01.png" alt="" width="30" height="30"></div><h3>Automatización de apps</h3><p>Integraciones por API, bots, reportes automáticos y sincronización de datos.</p></div></div>
+    <div class="tile rv"><div><div class="ico"><img src="{{ROOT}}assets/img/ai/icon-10.png" alt="" width="30" height="30"></div><h3>Marketing digital</h3><p>Redes sociales, captación de clientes, embudos, campañas y mensajes automáticos.</p></div></div>
+    <div class="tile dark rv"><div><div class="ico"><img src="{{ROOT}}assets/img/ai/icon-14.png" alt="" width="30" height="30"></div><h3>Chatbots 24/7</h3><p>Atención, agendamiento y seguimiento de clientes sin intervención manual.</p></div></div>
   </div>
   <div class="chips"><span>n8n</span><span>APIs</span><span>Webhooks</span><span>Google Workspace</span><span>WhatsApp</span><span>CRM</span><span>IA</span></div>
 </section>
@@ -177,10 +177,10 @@
   <p class="sub">Imágenes, videos y textos creados con inteligencia artificial para que tu marca destaque en redes.</p>
   <div class="promptbox rv"><span class="pl">Prompt</span><div class="pt" id="pt"></div><span class="cur"></span></div>
   <div class="bento">
-    <div class="tile rv"><div><div class="ico">🖼️</div><h3>Imágenes y diseños</h3><p>Fotos de producto, mockups, logos y piezas gráficas generadas con IA, listas para publicar.</p></div></div>
-    <div class="tile rv"><div><div class="ico">🎬</div><h3>Videos y reels con IA</h3><p>Videos cortos, animaciones de producto y anuncios para Instagram, TikTok y WhatsApp.</p></div></div>
-    <div class="tile rv"><div><div class="ico">✍️</div><h3>Textos y calendario</h3><p>Copys, guiones, descripciones y un calendario de contenido pensado para tu negocio.</p></div></div>
-    <div class="tile dark rv"><div><div class="ico">🎙️</div><h3>Voz y avatares</h3><p>Locuciones, presentadores virtuales y contenido automatizado conectado con n8n.</p></div></div>
+    <div class="tile rv"><div><div class="ico"><img src="{{ROOT}}assets/img/ai/icon-09.png" alt="" width="30" height="30"></div><h3>Imágenes y diseños</h3><p>Fotos de producto, mockups, logos y piezas gráficas generadas con IA, listas para publicar.</p></div></div>
+    <div class="tile rv"><div><div class="ico"><img src="{{ROOT}}assets/img/ai/icon-05.png" alt="" width="30" height="30"></div><h3>Videos y reels con IA</h3><p>Videos cortos, animaciones de producto y anuncios para Instagram, TikTok y WhatsApp.</p></div></div>
+    <div class="tile rv"><div><div class="ico"><img src="{{ROOT}}assets/img/ai/icon-06.png" alt="" width="30" height="30"></div><h3>Textos y calendario</h3><p>Copys, guiones, descripciones y un calendario de contenido pensado para tu negocio.</p></div></div>
+    <div class="tile dark rv"><div><div class="ico"><img src="{{ROOT}}assets/img/ai/icon-11.png" alt="" width="30" height="30"></div><h3>Voz y avatares</h3><p>Locuciones, presentadores virtuales y contenido automatizado conectado con n8n.</p></div></div>
   </div>
   <div class="chips"><span>Imágenes IA</span><span>Video IA</span><span>Redes sociales</span><span>Branding</span><span>Automatización de publicaciones</span></div>
 </section>
@@ -201,10 +201,10 @@
     </svg>
   </div>
   <div class="bento">
-    <div class="tile rv"><div><div class="ico">🏭</div><h3>Automatización industrial</h3><p>Diseño e implementación de procesos automatizados y modernización de líneas.</p></div></div>
-    <div class="tile rv"><div><div class="ico">🧠</div><h3>Programación de PLC</h3><p>Desarrollo, modificación y depuración de programas PLC, HMI y control de procesos.</p></div></div>
-    <div class="tile rv"><div><div class="ico">💻</div><h3>Programación y software</h3><p>Apps web, paneles de datos y herramientas a la medida de tu operación.</p></div></div>
-    <div class="tile dark rv"><div><div class="ico">🛠️</div><h3>Asesoría y soporte</h3><p>Diagnóstico, documentación técnica y acompañamiento en tus proyectos.</p></div></div>
+    <div class="tile rv"><div><div class="ico"><img src="{{ROOT}}assets/img/ai/icon-00.png" alt="" width="30" height="30"></div><h3>Automatización industrial</h3><p>Diseño e implementación de procesos automatizados y modernización de líneas.</p></div></div>
+    <div class="tile rv"><div><div class="ico"><img src="{{ROOT}}assets/img/ai/icon-15.png" alt="" width="30" height="30"></div><h3>Programación de PLC</h3><p>Desarrollo, modificación y depuración de programas PLC, HMI y control de procesos.</p></div></div>
+    <div class="tile rv"><div><div class="ico"><img src="{{ROOT}}assets/img/ai/icon-04.png" alt="" width="30" height="30"></div><h3>Programación y software</h3><p>Apps web, paneles de datos y herramientas a la medida de tu operación.</p></div></div>
+    <div class="tile dark rv"><div><div class="ico"><img src="{{ROOT}}assets/img/ai/icon-07.png" alt="" width="30" height="30"></div><h3>Asesoría y soporte</h3><p>Diagnóstico, documentación técnica y acompañamiento en tus proyectos.</p></div></div>
   </div>
 </section>
 
@@ -225,14 +225,14 @@
 <section class="tab" id="tools" role="tabpanel">
   <h2>Herramientas hechas por mí.</h2>
   <p class="sub">Utilidades que desarrollé y puedes usar aquí mismo. Todo corre en tu navegador: nada se sube a ningún servidor.</p>
-  <p class="etlmuted" style="margin:0 0 10px"><a class="link" href="{{ROOT}}personal/" target="_blank" rel="noopener">🔒 Área personal · acceso restringido ↗</a></p>
-  <div class="seg tsel" id="toolSel"><button class="on" data-v="t1">🔍 Lector HTML</button><button data-v="t2">💬 Link WhatsApp</button><button data-v="t3">{ } JSON</button><button data-v="t4">📐 Roscas</button><button data-v="t5">💰 Cotizar</button><button data-v="t6">🏗️ ETL</button><button data-v="t7">📊 CSV</button><button data-v="t8">🛠️ Mantenimiento</button><button data-v="t9">🔍 Visión</button><button data-v="t10">📈 Producción</button><button data-v="t11">🧠 Fichas</button><button data-v="t14">🙂 Rostro local</button><button data-v="t15">🌳 Árbol de decisiones</button><button data-v="t16">🔳 Código QR</button><button data-v="t17">🏦 Préstamos e interés</button><button data-v="t18">🗂️ Tablero de tareas</button><button data-v="t19">🔐 Contraseñas</button><button data-v="t20">🎡 Ruleta</button></div>
+  <p class="etlmuted" style="margin:0 0 10px"><a class="link" href="{{ROOT}}personal/" target="_blank" rel="noopener"> Área personal · acceso restringido ↗</a></p>
+  <div class="seg tsel" id="toolSel"><button class="on" data-v="t1"> Lector HTML</button><button data-v="t2"> Link WhatsApp</button><button data-v="t3">{ } JSON</button><button data-v="t4"> Roscas</button><button data-v="t5"> Cotizar</button><button data-v="t6"> ETL</button><button data-v="t7"> CSV</button><button data-v="t8"> Mantenimiento</button><button data-v="t9"> Visión</button><button data-v="t10"> Producción</button><button data-v="t11"> Fichas</button><button data-v="t14"> Rostro local</button><button data-v="t15"> Árbol de decisiones</button><button data-v="t16"> Código QR</button><button data-v="t17"> Préstamos e interés</button><button data-v="t18"> Tablero de tareas</button><button data-v="t19"> Contraseñas</button><button data-v="t20"> Ruleta</button></div>
 
   <div class="tool on" id="t1">
     <div class="rd">
       <div class="rd-in">
         <div class="rd-bar">
-          <label class="mini" for="hFile">📂 Abrir<input type="file" id="hFile" accept=".html,.htm,.txt" hidden></label>
+          <label class="mini" for="hFile"> Abrir<input type="file" id="hFile" accept=".html,.htm,.txt" hidden></label>
           <button class="mini" id="hSample">Ejemplo</button>
           <button class="mini" id="hCopy">Copiar</button>
           <button class="mini" id="hDown">Descargar</button>
@@ -244,7 +244,7 @@
       <div class="rd-out">
         <div class="rd-bar">
           <div class="seg sm" id="hView"><button class="on" data-v="prev">Vista previa</button><button data-v="code">Código</button></div>
-          <div class="seg sm" id="hDev"><button class="on" data-w="100%">💻</button><button data-w="390px">📱</button></div>
+          <div class="seg sm" id="hDev"><button class="on" data-w="100%" aria-label="Escritorio">Escritorio</button><button data-w="390px" aria-label="Móvil">Móvil</button></div>
           <button class="mini" id="hOpen">↗ Pestaña</button>
         </div>
         <div id="hPrev"><div id="hFrameBox"><iframe id="hFrame" title="Vista previa" sandbox="allow-scripts allow-forms allow-modals"></iframe></div></div>
@@ -314,7 +314,7 @@
       <div class="etlhead"><b>Visor de CSV</b><span class="etlmuted">estadísticas y gráfica</span></div>
       <p class="etlmuted" style="margin:0 0 12px">Carga un archivo o pega tu CSV. Todo se procesa en tu navegador: el archivo no sale de tu equipo.</p>
       <textarea id="cvIn" class="etlin" spellcheck="false" aria-label="CSV de entrada"></textarea>
-      <div class="rd-bar" style="margin-top:10px"><button class="pill sm" id="cvRun" type="button">Analizar</button><label class="mini" for="cvFile">📂 Abrir CSV<input type="file" id="cvFile" accept=".csv,text/csv" hidden></label><button class="mini" id="cvSample" type="button">Usar ejemplo</button></div>
+      <div class="rd-bar" style="margin-top:10px"><button class="pill sm" id="cvRun" type="button">Analizar</button><label class="mini" for="cvFile"> Abrir CSV<input type="file" id="cvFile" accept=".csv,text/csv" hidden></label><button class="mini" id="cvSample" type="button">Usar ejemplo</button></div>
       <div class="etlkpi cvkpi" id="cvKpi"></div>
       <div id="cvStats"></div>
       <div id="cvPrev"></div>
@@ -370,7 +370,7 @@
       <div class="etlhead"><b>Producción y calidad</b><span class="etlmuted">OEE, defectos y tendencia</span></div>
       <p class="etlmuted" style="margin:0 0 12px">Datos de ejemplo de 30 días, 3 turnos y 3 máquinas. Puedes pegar o subir tu propio CSV con las columnas: <b>fecha, turno, maquina, piezas, rosca, cabeza, longitud, rebaba, ciclo_s, paro_min</b>.</p>
       <textarea id="pdIn" class="etlin" spellcheck="false" aria-label="CSV de producción"></textarea>
-      <div class="rd-bar" style="margin-top:10px"><button class="pill sm" id="pdRun" type="button">Analizar</button><label class="mini" for="pdFile">📂 Subir CSV<input type="file" id="pdFile" accept=".csv,text/csv" hidden></label><button class="mini" id="pdSample" type="button">Datos de ejemplo</button></div>
+      <div class="rd-bar" style="margin-top:10px"><button class="pill sm" id="pdRun" type="button">Analizar</button><label class="mini" for="pdFile"> Subir CSV<input type="file" id="pdFile" accept=".csv,text/csv" hidden></label><button class="mini" id="pdSample" type="button">Datos de ejemplo</button></div>
       <div id="pdOut" style="margin-top:16px"></div>
     </div>
   </div>
@@ -465,8 +465,9 @@
   <a class="pill" id="wa2" href="#" target="_blank" rel="noopener">Escribir por WhatsApp</a>
 </div>
 </main>
-<a class="fab" href="https://wa.me/{{WA_NUMBER}}?text={{FAB_MSG}}" target="_blank" rel="noopener" aria-label="Escribir por WhatsApp">💬 <span>WhatsApp</span></a>
+<a class="fab" href="https://wa.me/{{WA_NUMBER}}?text={{FAB_MSG}}" target="_blank" rel="noopener" aria-label="Escribir por WhatsApp"> <span>WhatsApp</span></a>
 {{CV_BUILDER}}
+{{SOCIAL}}
 <footer>© {{YEAR}} Taller 3D &amp; Automatización · Colombia · <span class="build-stamp">{{BUILD_LABEL}} {{BUILD_STAMP}}</span></footer>
 <script src="{{ROOT}}assets/js/i18n.{{LANG}}.js" defer></script>
 <script src="{{ROOT}}assets/js/app.js" defer></script>

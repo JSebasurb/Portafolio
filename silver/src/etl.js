@@ -104,14 +104,14 @@
   }
   function section(layer) {
     var l = last;
-    if (layer === 'bronze') return '<div class="etlsec bz"><h3>🥉 Bronze · ' + T('datos crudos') + '</h3><p>' + l.bronze.length + ' ' + T('filas tal como llegaron. No se modifican.') + '</p>' +
+    if (layer === 'bronze') return '<div class="etlsec bz"><h3> Bronze · ' + T('datos crudos') + '</h3><p>' + l.bronze.length + ' ' + T('filas tal como llegaron. No se modifican.') + '</p>' +
       table(l.bronze, l.header, 6) + '<button class="mini" data-dl="bronze">⬇ CSV</button></div>';
-    if (layer === 'silver') return '<div class="etlsec sv"><h3>🥈 Silver · ' + T('limpios y validados') + '</h3><p>' + l.silver.length + ' ' + T('válidas') + ' · ' + l.rej.length + ' ' + T('rechazadas') + '</p>' +
+    if (layer === 'silver') return '<div class="etlsec sv"><h3> Silver · ' + T('limpios y validados') + '</h3><p>' + l.silver.length + ' ' + T('válidas') + ' · ' + l.rej.length + ' ' + T('rechazadas') + '</p>' +
       table(l.silver, ['order_id', 'fecha', 'region', 'producto', 'cantidad', 'precio', 'total'], 6) +
       (l.rej.length ? '<div class="etlrej"><b>' + T('Rechazadas') + ':</b> ' + l.rej.map(function (r) { return '#' + r.id + ' (' + T(r.motivo) + ')'; }).join(' · ') + '</div>' : '') +
       '<button class="mini" data-dl="silver">⬇ CSV</button></div>';
     var g = l.gold;
-    return '<div class="etlsec gd"><h3>🥇 Gold · ' + T('indicadores') + '</h3>' +
+    return '<div class="etlsec gd"><h3> Gold · ' + T('indicadores') + '</h3>' +
       '<div class="etlkpi"><div><span>' + T('Ventas') + '</span><b>' + money(g.total) + '</b></div><div><span>' + T('Pedidos') + '</span><b>' + g.pedidos + '</b></div><div><span>' + T('Ticket promedio') + '</span><b>' + money(g.ticket) + '</b></div></div>' +
       table(g.regiones, ['region', 'pedidos', 'unidades', 'ventas'], 5) +
       '<button class="mini" data-dl="gold">⬇ CSV</button></div>';

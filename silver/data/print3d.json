@@ -50,7 +50,7 @@
       "gear": "Engranaje",
       "key": "Llavero",
       "vase": "Florero",
-      "open": "📂 Abrir STL",
+      "open": " Abrir STL",
       "auto": "Girar",
       "zin": "Acercar",
       "zout": "Alejar",
@@ -68,32 +68,32 @@
     "h_uses": "¿Qué puedo imprimir?",
     "uses": [
       [
-        "🧩",
+        "",
         "Prototipos",
         "Prueba una idea en físico antes de fabricarla en serie."
       ],
       [
-        "🔧",
+        "",
         "Repuestos",
         "Piezas de reemplazo para equipos, muebles y herramientas, según el tamaño y el material."
       ],
       [
-        "📦",
+        "",
         "Carcasas y soportes",
         "Cajas para sensores, placas electrónicas y proyectos de automatización."
       ],
       [
-        "🎁",
+        "",
         "Figuras y regalos",
         "Llaveros, figuras y detalles personalizados."
       ],
       [
-        "🏫",
+        "",
         "Proyectos académicos",
         "Maquetas y piezas para trabajos, ferias y semilleros."
       ],
       [
-        "🛠️",
+        "",
         "Organizadores",
         "Soportes, ganchos y organizadores a tu medida."
       ]
@@ -176,28 +176,28 @@
     "special_sub": "Más allá de lo básico: acabados y juegos de colores para que tu pieza destaque.",
     "special": [
       [
-        "🌙",
+        "",
         "Brillan en la oscuridad",
         "Piezas en PLA fotoluminiscente: se cargan con la luz y brillan cuando se apaga. Ideales para llaveros, figuras y decoración.",
         "Hola, quiero una pieza en 3D que brille en la oscuridad",
         ""
       ],
       [
-        "🎨",
+        "",
         "Piezas tricolor",
         "Piezas con tres colores, logradas con cambios de filamento por capas o con partes ensambladas. Para llaveros, letreros y figuras.",
         "Hola, quiero una pieza en 3D tricolor",
         ""
       ],
       [
-        "♟️",
+        "",
         "Piezas de ajedrez",
         "Piezas sueltas o sets completos, en los colores que elijas.",
         "Hola, quiero cotizar piezas de ajedrez impresas en 3D",
         ""
       ],
       [
-        "💀",
+        "",
         "Esqueletos articulados",
         "Figuras con articulaciones móviles, ideales como llavero o para coleccionar.",
         "Hola, quiero un esqueleto articulado impreso en 3D",
@@ -257,7 +257,7 @@
       "gear": "Gear",
       "key": "Keychain",
       "vase": "Vase",
-      "open": "📂 Open STL",
+      "open": " Open STL",
       "auto": "Spin",
       "zin": "Zoom in",
       "zout": "Zoom out",
@@ -275,32 +275,32 @@
     "h_uses": "What can I print?",
     "uses": [
       [
-        "🧩",
+        "",
         "Prototypes",
         "Test an idea physically before producing it in volume."
       ],
       [
-        "🔧",
+        "",
         "Spare parts",
         "Replacement parts for equipment, furniture and tools, depending on size and material."
       ],
       [
-        "📦",
+        "",
         "Enclosures and mounts",
         "Boxes for sensors, electronic boards and automation projects."
       ],
       [
-        "🎁",
+        "",
         "Figures and gifts",
         "Keychains, figures and custom details."
       ],
       [
-        "🏫",
+        "",
         "Academic projects",
         "Models and parts for coursework, fairs and research groups."
       ],
       [
-        "🛠️",
+        "",
         "Organizers",
         "Holders, hooks and organizers made to measure."
       ]
@@ -383,28 +383,28 @@
     "special_sub": "Beyond the basics: finishes and color combinations so your piece stands out.",
     "special": [
       [
-        "🌙",
+        "",
         "Glow in the dark",
         "Photoluminescent PLA pieces: they charge with light and glow when it goes out. Great for keychains, figures and decoration.",
         "Hi, I'd like a glow-in-the-dark 3D piece",
         ""
       ],
       [
-        "🎨",
+        "",
         "Three-color pieces",
         "Pieces with three colors, made with filament changes by layer or with assembled parts. For keychains, signs and figures.",
         "Hi, I'd like a three-color 3D piece",
         ""
       ],
       [
-        "♟️",
+        "",
         "Chess pieces",
         "Single pieces or full sets, in the colors you choose.",
         "Hi, I'd like a quote for 3D-printed chess pieces",
         ""
       ],
       [
-        "💀",
+        "",
         "Articulated skeletons",
         "Figures with movable joints, great as a keychain or a collectible.",
         "Hi, I'd like a 3D-printed articulated skeleton",

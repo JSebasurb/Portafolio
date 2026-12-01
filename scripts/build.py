@@ -96,11 +96,26 @@ def localize(x, L):
     return x
 
 
+def ico_html(item, root):
+    """Icono 3D si el elemento tiene 'img'; si no, la abreviatura de siempre."""
+    if item.get("img"):
+        return '<img class="ico3d" src="' + root + item["img"] + '" alt="" width="36" height="36">'
+    return e(item.get("icon", ""))
+
+def exp_item(x, u, root):
+    img = ('<img class="tl-ico" src="' + root + x["img"] + '" alt="" width="40" height="40">') if x.get("img") else ""
+    badge = ('<span class="badge-ind">' + e(x["badge"]) + '</span>') if x.get("badge") else ""
+    svc = ('<ul class="svc">' + "".join("<li>" + e(t) + "</li>" for t in x["services"]) + "</ul>") if x.get("services") else ""
+    win = ('<p class="win"><b>' + e(u["win"]) + '</b> ' + e(x["achievement"]) + '</p>') if x.get("achievement") else ""
+    return ('<div class="tl-item rv">' + img + '<div class="tl-per">' + e(x["period"]) + '</div>' + badge
+            + '<h3>' + e(x["role"]) + '</h3><div class="tl-co">' + e(x["company"]) + '</div><p>' + e(x["text"]) + '</p>' + svc + win + '</div>')
+
+
 def render_profile(p, num, u, root):
-    skills = "".join(f'<div class="tile rv"><div><div class="ico">{s["icon"]}</div><h3>{e(s["title"])}</h3><div class="chips left">{chips(s["items"])}</div></div></div>' for s in p["skills"])
-    exp = "".join(f'<div class="tl-item rv"><div class="tl-per">{e(x["period"])}</div><h3>{e(x["role"])}</h3><div class="tl-co">{e(x["company"])}</div><p>{e(x["text"])}</p><p class="win"><b>{e(u["win"])}</b> {e(x["achievement"])}</p></div>' for x in p["experience"])
+    skills = "".join(f'<div class="tile rv"><div><div class="ico">{ico_html(s, root)}</div><h3>{e(s["title"])}</h3><div class="chips left">{chips(s["items"])}</div></div></div>' for s in p["skills"])
+    exp = "".join(exp_item(x, u, root) for x in p["experience"])
     projs = "".join(
-        f'<div class="tile rv"><div><div class="ico">{x["icon"]}</div><h3>{e(x["title"])}</h3><div class="meta">{e(x["meta"])}</div><p>{e(x["text"])}</p>'
+        f'<div class="tile rv"><div><div class="ico">{ico_html(x, root)}</div><h3>{e(x["title"])}</h3><div class="meta">{e(x["meta"])}</div><p>{e(x["text"])}</p>'
         + (f'<p class="win"><b>{e(u["impact"])}</b> {e(x["impact"])}</p>' if x["impact"] else "")
         + '<div class="tag-row">' + "".join(f"<span>{e(t)}</span>" for t in x.get("tags", [])) + "</div>"
         + (f'<a class="repo" href="{e(x["link"])}" target="_blank" rel="noopener">{e(u["repo"])} ›</a>' if x.get("link") else "")
@@ -115,7 +130,7 @@ def render_profile(p, num, u, root):
     <a class="link" href="{e(p["github"])}" target="_blank" rel="noopener">GitHub ›</a>
     <a class="link" href="{e(p["youtube"])}" target="_blank" rel="noopener">YouTube ›</a>
   </div>
-  <div class="cv-sum rv"><p class="eyebrow">{e(u["s_profile"])}</p><p>{e(p["summary"])}</p>{("<p class=\"enfoque\">"+e(p["focus"])+"</p>") if p.get("focus") else ""}</div>
+  <div class="cv-sum rv"><p class="eyebrow">{e(u["s_profile"])}</p><p>{e(p.get("intro") or p["summary"])}</p>{("<p class=\"frase\">"+e(p["quote"])+"</p>") if p.get("quote") else ""}{("<p class=\"enfoque\">"+e(p["focus"])+"</p>") if p.get("focus") else ""}</div>
   <h3 class="sec">{e(u["s_skills"])}</h3><div class="bento">{skills}</div>
   <h3 class="sec">{e(u["s_exp"])}</h3><div class="tl">{exp}</div>
   <h3 class="sec">{e(u["s_proj"])}</h3><div class="bento">{projs}</div>
@@ -123,11 +138,19 @@ def render_profile(p, num, u, root):
   <h3 class="sec">{e(u["s_edu"])}</h3><label class="edu-switch"><input type="checkbox" id="soloPrincipal" role="switch" checked> <span>{e("Mostrar solo la maestría" if u["s_edu"].lower().startswith("educ") else "Show only the master's")}</span></label><div class="tl solo" id="eduWrap">{edu}</div>
   <div class="cta rv" style="margin-top:50px">
     <h2>{e(u["work"])}</h2>
-    <p class="sub">📍 {e(p["location"])} · ✉️ <a class="link" style="padding:0" href="mailto:{e(p["email"])}">{e(p["email"])}</a> · 📞 {e(p["phone_display"])}</p>
+    <p class="sub">{e(p["location"])} · ✉ <a class="link" style="padding:0" href="mailto:{e(p["email"])}">{e(p["email"])}</a> · {e(p["phone_display"])}</p>
     <a class="pill" href="https://wa.me/{num}" target="_blank" rel="noopener">{e(u["wa"])}</a> <button class="link" data-go="contacto">{e(u["use_form"])}</button>
   </div>
 </section>'''
 
+
+def media_icon(x, root):
+    """Miniatura de proyecto: icono 3D si el dato es una abreviatura o está vacío."""
+    t = (x.get("emoji") or "").strip()
+    if t and not re.fullmatch(r"[A-Z0-9•]{1,3}", t):
+        return e(t)
+    idx = sum(ord(ch) for ch in (x.get("title") or "")) % 20
+    return '<img class="ico3d" src="' + root + 'assets/img/3d/3d-%02d.png" alt="" width="64" height="64">' % idx
 
 def render_projects(pj, L, u, root):
     items = [localize(x, L) for x in pj["projects"] if x.get("visible", True)]
@@ -144,7 +167,7 @@ def render_projects(pj, L, u, root):
             media = f'<img loading="lazy" decoding="async" src="{root}assets/projects/{e(thumb)}" alt="{e(u["thumb"])} {e(x["title"])}">'
         else:
             g1, g2 = GRADS[i % len(GRADS)]
-            media = f'<div class="pfb" style="background:linear-gradient(135deg,{g1},{g2})"><span>{x.get("emoji", "📁")}</span></div>'
+            media = f'<div class="pfb" style="background:linear-gradient(135deg,{g1},{g2})">{media_icon(x, root)}</div>'
         link = x.get("link", "").strip()
         if link:
             th = f'<a class="pthumb" href="{e(link)}" target="_blank" rel="noopener" aria-label="{e(u["open"])} {e(x["title"])}">{media}</a>'
@@ -251,7 +274,7 @@ def render_video(vd, L, num, root=""):
     return f'''<section class="tab" id="video">
   <h2>{e(d["title"])}</h2>
   <p class="sub">{e(d["sub"])}</p>
-  <div class="chan rv"><div class="chan-av">🎬</div><div><p class="eyebrow">{e(d["ch_eyebrow"])}</p><h3>{e(ch["name"])} <small>{e(ch["handle"])}</small></h3><p>{e(d["ch_text"])}</p><div class="chips left">{tags}</div>
+  <div class="chan rv"><div class="chan-av"></div><div><p class="eyebrow">{e(d["ch_eyebrow"])}</p><h3>{e(ch["name"])} <small>{e(ch["handle"])}</small></h3><p>{e(d["ch_text"])}</p><div class="chips left">{tags}</div>
     <div class="ctas" style="justify-content:flex-start;margin-top:18px"><a class="pill" href="{e(ch["url"])}" target="_blank" rel="noopener">{e(d["btn_channel"])}</a><a class="link" href="{e(ch["url"])}?sub_confirmation=1" target="_blank" rel="noopener">{e(d["btn_sub"])} ›</a></div></div></div>
   <h3 class="sec">{e(d["h_latest"])}</h3>
   <p class="sub" style="text-align:left;margin:0 0 14px;max-width:none">{e(d["latest_sub"])}</p>
@@ -268,7 +291,7 @@ def render_games(d, root=""):
         if c.get("image"):
             assert (SILVER / "assets" / "catalog" / c["image"]).exists(), f"Falta {c['image']}"
             return f'<img class="gimg" loading="lazy" decoding="async" src="{rt}assets/catalog/{e(c["image"])}" alt="{e(c["title"])}">' + (f'<span class="gtag">♪ {e(c["music"])}</span>' if c.get("music") else "")
-        return f'<span>{c["emoji"]}</span>'
+        return f'<span>{c["emoji"]}</span>' if len(c.get('emoji', '')) > 3 else ''
 
     def head(c):
         if not c.get("section"):
@@ -329,7 +352,7 @@ CVB = {
 }
 # grupos de habilidades y proyectos que aparecen marcados por defecto (enfoque: ingeniería de datos)
 CVB_EDU_DEFAULT = {0, 1, 2, 4, 6}  # Maestría, Ingeniería, Platzi ingeniero de datos, Bootcamp IA, Ciberseguridad estratégica
-CVB_SKILL_DEFAULT = {0, 1}  # Machine Learning & IA, Cloud/Datos
+CVB_SKILL_DEFAULT = {1, 2}  # Datos e IA, Nube (según el CV)
 CVB_PROJECT_DEFAULT = ("Pipeline ETL", "ETL epidemiológico", "Mantenimiento predictivo", "Dashboard de producción", "Laboratorio ETL")
 
 def cv_builder_html(prof, L, root):
@@ -355,6 +378,25 @@ def cv_builder_html(prof, L, root):
             '</dialog>'
             f'<script type="application/json" id="cvData">{js}</script>'
             f'<script src="{root}assets/js/cvbuilder.js" defer></script>')
+
+def social_html(prof, num, L, root=""):
+    """Enlaces a redes con insignias SVG de marca (sin imágenes externas)."""
+    es = L != "en"
+    items = []
+    if prof.get("linkedin"):
+        items.append((prof["linkedin"], "LinkedIn", '<img src="{root}assets/img/social/linkedin.png" alt="" width="24" height="24">'))
+    if prof.get("github"):
+        items.append((prof["github"], "GitHub", '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#181717"/><text x="12" y="16" text-anchor="middle" font-size="9.5" font-weight="700" fill="#fff" font-family="Arial,Helvetica,sans-serif">GH</text></svg>'))
+    if prof.get("youtube"):
+        items.append((prof["youtube"], "YouTube", '<img src="{root}assets/img/social/youtube.png" alt="" width="24" height="24">'))
+    items.append((f"https://wa.me/{num}", "WhatsApp", '<img src="{root}assets/img/social/whatsapp.png" alt="" width="24" height="24">'))
+    if prof.get("email"):
+        items.append((f"mailto:{prof['email']}", "Correo" if es else "Email", '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="1" y="5" width="22" height="14" rx="2.5" fill="#0A84FF"/><path d="M2.5 6.5l9.5 6.5 9.5-6.5" fill="none" stroke="#fff" stroke-width="1.6" stroke-linejoin="round"/></svg>'))
+    out = []
+    for href, label, svg in items:
+        ext = ' target="_blank" rel="noopener"' if not href.startswith("mailto:") else ""
+        out.append(f'<a class="soc" href="{e(href)}" aria-label="{e(label)}" title="{e(label)}"{ext}>{svg.replace("{root}", root)}<span>{e(label)}</span></a>')
+    return '<nav class="socials" aria-label="' + ("Redes y contacto" if es else "Social and contact") + '">' + "".join(out) + "</nav>"
 
 def json_ld(p, cfg, u, url, L):
     """Datos estructurados (schema.org) en un solo bloque @graph: persona, organización y sitio."""
@@ -456,6 +498,11 @@ def main():
     if (SILVER / "personal").exists():
         shutil.copytree(SILVER / "personal", GOLD / "personal", dirs_exist_ok=True)
 
+    # --- iconos y logos (subcarpetas de assets/img)
+    for sub in ("social", "ai", "3d"):
+        if (SILVER / "assets" / "img" / sub).exists():
+            shutil.copytree(SILVER / "assets" / "img" / sub, GOLD / "assets" / "img" / sub, dirs_exist_ok=True)
+
     # --- datos de la academia CATO (apps creadas)
 
     # --- una página por idioma
@@ -474,6 +521,7 @@ def main():
         rep = {
             "{{PROFILE_SECTION}}": render_profile(prof, num, u, root),
             "{{CV_BUILDER}}": cv_builder_html(prof, L, root),
+            "{{SOCIAL}}": social_html(prof, num, L, root),
             "{{PROJECTS_SECTION}}": render_projects(pj, L, u, root),
             "{{CATALOG_SECTION}}": render_catalog(cat, L, u, root, num),
             "{{BLOG_SECTION}}": render_blog(blog[L], u),
@@ -491,7 +539,30 @@ def main():
         }
         for k, v in rep.items():
             html = html.replace(k, v)
+        # Carga diferida: las imágenes fuera de la primera pantalla no bloquean la carga; el logo se queda inmediato
         out = GOLD / "index.html" if L == "es" else GOLD / "en" / "index.html"
+        from PIL import Image as _PIL
+        _dim_cache = {}
+        def _dims(src):
+            if src in _dim_cache: return _dim_cache[src]
+            p = (out.parent / src).resolve()
+            try:
+                with _PIL.open(p) as im: d = im.size
+            except Exception:
+                d = None
+            _dim_cache[src] = d
+            return d
+        def _lazy(m):
+            tag = m.group(0)
+            add = ""
+            if "width=" not in tag and "data:" not in tag:
+                sm = re.search(r'src="([^"]+)"', tag)
+                d = _dims(sm.group(1)) if sm else None
+                if d: add += f' width="{d[0]}" height="{d[1]}"'
+            if "loading=" in tag or "logo" in tag or "favicon" in tag:
+                return tag[:-1] + add + ">" if add else tag
+            return tag[:-1] + add + ' loading="lazy" decoding="async">'
+        html = re.sub(r"<img\b[^>]*>", _lazy, html)
         out.write_text(html, encoding="utf-8")
 
         akazu = ""

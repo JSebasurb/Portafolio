@@ -10,7 +10,7 @@ function show(t){
 document.querySelectorAll('.tabs button').forEach(function(b){b.addEventListener('click',function(){show(b.dataset.t);window.scrollTo({top:0,behavior:'smooth'})})});
 document.getElementById('goLab').addEventListener('click',function(){show('tienda');setTimeout(function(){document.getElementById('labT').scrollIntoView({behavior:'smooth'})},50)});
 observe();
-var P={v:'key',t:T('Tu nombre'),e:'⭐',c:'linear-gradient(135deg,#ff9f0a,#ff375f)'},prod=document.getElementById('prod');
+var P={v:'key',t:T('Tu nombre'),e:'★',c:'linear-gradient(135deg,#ff9f0a,#ff375f)'},prod=document.getElementById('prod');
 function draw(){prod.className='prod '+(P.v==='key'?'key':'case'+(P.v==='glass'?' glass':''))+(P.img?' hasimg':'');prod.style.background=P.img?'#fff url('+P.img+') center/cover no-repeat':P.c;
   document.getElementById('ring').style.display=P.v==='key'?'block':'none';document.getElementById('modelF').hidden=P.v==='key';
   document.getElementById('pem').textContent=P.e;document.getElementById('ptx').textContent=P.t||' '}

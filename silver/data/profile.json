@@ -1,6 +1,6 @@
 {
   "name": "Juan Sebastián Sánchez Urbano",
-  "headline": "Ingeniero en Automática Industrial · Soluciones digitales, Machine Learning y Ciencia de Datos",
+  "headline": "Ingeniero en Automática Industrial | Forward Deployed Engineer | Software, datos e IA",
   "location": "Cali, Colombia",
   "email": "jsebasurb@hotmail.com",
   "phone_display": "+57 301 389 2534",
@@ -8,93 +8,148 @@
   "github": "https://github.com/JSebasurb",
   "portfolio": "https://jsebasurb.github.io/Portafolio/",
   "cv_file": "assets/docs/CV_Juan_Sebastian_Sanchez.pdf",
-  "summary": "Me mueve la curiosidad y el gusto por construir cosas que funcionen de verdad, ya sea prototipando una pieza física o desplegando una solución en la nube con Inteligencia Artificial. Soy Ingeniero en Automática Industrial evolucionando hacia la Ciencia de Datos y el desarrollo de soluciones digitales. Ayudo a empresas y proyectos a ahorrar tiempo y escalar mediante desarrollo web, automatización inteligente (n8n, chatbots con IA), Machine Learning y servicios en AWS.",
+  "summary": "Ingeniero en Automatización Industrial con maestría en curso en Ciencia de Datos e IA. Trabajo muy cerca del cliente, dentro o junto a su empresa, para adaptar, integrar y poner en producción soluciones tecnológicas: diagnóstico, diseño, implementación y adopción. Me gusta crear herramientas digitales, CRM y automatizaciones que agilizan el trabajo, y unir lo técnico con lo comercial (venta consultiva, enseñar y acompañar al equipo). Aprendo de forma constante nuevas tecnologías y herramientas digitales para aplicarlas con resultados reales.",
   "skills": [
     {
-      "title": "Machine Learning & IA",
-      "icon": "🤖",
+      "title": "Desarrollo e integración",
       "items": [
-        "Python (Scikit-Learn, XGBoost)",
-        "Modelado predictivo",
-        "Clasificación",
-        "Agentes de IA",
-        "Chatbots conversacionales",
-        "NLP (TF-IDF, PCA)",
-        "Validación cruzada"
-      ]
-    },
-    {
-      "title": "Cloud, Datos & Automatización",
-      "icon": "☁️",
-      "items": [
-        "AWS (Arquitectura Serverless)",
-        "n8n (Automatización de flujos)",
-        "Pipelines ETL",
-        "Arquitectura Medallón (Bronze/Silver/Gold)",
+        "Python",
+        "JavaScript",
+        "HTML5",
+        "CSS3",
         "APIs REST",
-        "SQL avanzado",
-        "MySQL"
-      ]
+        "n8n",
+        "Chatbots con IA",
+        "CRM y flujos de trabajo",
+        "Git",
+        "GitHub Actions (CI/CD)",
+        "Bash",
+        "YAML"
+      ],
+      "icon": "DE",
+      "img": "assets/img/3d/3d-14.png"
     },
     {
-      "title": "Desarrollo Web, Apps & BI",
-      "icon": "🌐",
+      "title": "Datos e IA",
       "items": [
-        "HTML5, CSS3, JavaScript, Bash, YAML",
-        "Dashboards interactivos",
+        "Machine Learning (Scikit-Learn, XGBoost)",
+        "Clasificación y validación cruzada",
+        "NLP",
+        "Agentes de IA",
+        "Pipelines ETL",
+        "Arquitectura Medallion",
+        "SQL y MySQL"
+      ],
+      "icon": "DE",
+      "img": "assets/img/3d/3d-02.png"
+    },
+    {
+      "title": "Nube",
+      "items": [
+        "AWS (arquitectura serverless)"
+      ],
+      "icon": "N",
+      "img": "assets/img/3d/3d-16.png"
+    },
+    {
+      "title": "Microsoft y BI",
+      "items": [
         "Power BI",
-        "R",
+        "SharePoint",
+        "Microsoft 365",
         "Excel avanzado",
-        "Git, GitHub Actions (CI/CD), GitHub Pages"
-      ]
+        "Dashboards interactivos",
+        "R"
+      ],
+      "icon": "MY",
+      "img": "assets/img/3d/3d-07.png"
     },
     {
-      "title": "Ingeniería & Consultoría B2B",
-      "icon": "⚙️",
+      "title": "Ingeniería y negocio",
       "items": [
-        "Ventas consultivas (Sales Engineering)",
-        "Automatización industrial (PLC, CNC, Robótica, IoT)",
-        "Prototipado CAD/CAM e Impresión 3D",
-        "Metodología PHVA"
-      ]
+        "Sales Engineering (venta consultiva)",
+        "PLC",
+        "CNC",
+        "Robótica",
+        "IoT",
+        "CAD/CAM",
+        "Impresión 3D",
+        "PDCA"
+      ],
+      "icon": "IY",
+      "img": "assets/img/3d/3d-04.png"
     }
   ],
   "experience": [
     {
-      "period": "Sep 2026 – Actualidad",
-      "role": "Fundador & Consultor de Soluciones Digitales",
-      "company": "JS Soluciones · Cali, Colombia",
-      "text": "Diseño y despliegue de soluciones digitales a la medida para negocios: páginas y aplicaciones web, automatización de procesos con n8n, integración de chatbots con IA y servicios en la nube (AWS).",
-      "achievement": "Logro: gestión integral del ciclo comercial y técnico, del diagnóstico a la entrega."
-    },
-    {
-      "period": "2019 – Nov 2025 · Mar – Sep 2026",
-      "role": "Asesor Técnico, Comercial y de Automatización de Datos",
-      "company": "Proeléctricos · Popayán, Cauca",
-      "text": "Analicé y validé información técnica y operativa de clientes para estructurar soluciones integrales, garantizando la calidad y trazabilidad de los registros comerciales.",
-      "achievement": "Logro: Diseñé un pipeline en n8n con chatbot para canal web que extrae, valida y enruta reportes y solicitudes de clientes en tiempo real."
-    },
-    {
-      "period": "Oct 2025 – Ene 2026",
-      "role": "Líder de Área CNC y Robótica (Analítica de Producción)",
+      "role": "Líder de Área y Programador CNC",
       "company": "Metálicas Mundial · Candelaria, Valle del Cauca",
-      "text": "Lideré la captura y análisis de variables críticas de manufactura y control de calidad, garantizando la confiabilidad de los datos del proceso.",
-      "achievement": "Logro: identifiqué cuellos de botella y optimicé tiempos de ciclo mediante analítica operativa y mejora continua (PHVA), incrementando la productividad del área."
+      "period": "Oct 2025 – Ene 2026",
+      "text": "Programé principalmente la máquina láser CNC y lideré el área de producción.",
+      "achievement": "Analicé variables críticas de manufactura y calidad, identifiqué cuellos de botella y optimicé tiempos de ciclo con PDCA, aumentando la productividad.",
+      "img": "assets/img/3d/3d-04.png"
     },
     {
-      "period": "2025 – Actualidad",
-      "role": "Fundador & Diseñador de Fabricación Digital",
+      "role": "Asesor Comercial y Técnico",
+      "company": "Proeléctricos · Popayán, Cauca",
+      "period": "2024 – 2025",
+      "text": "Creé la página web de la empresa e impulsé los medios y las ventas digitales para ampliar el alcance comercial. Asesoré a clientes en soluciones técnicas y comerciales, con calidad y trazabilidad de los registros.",
+      "achievement": "Desarrollé un pipeline en n8n conectado a un chatbot web que extrae, valida y enruta solicitudes de clientes en tiempo real hacia los equipos responsables.",
+      "img": "assets/img/3d/3d-05.png"
+    },
+    {
+      "role": "Fundador, JS Soluciones (en desarrollo)",
+      "company": "JS Soluciones · Cali, Colombia",
+      "period": "Sep 2026 – Presente",
+      "text": "Construyo soluciones digitales a medida, desde el diagnóstico hasta la adopción.",
+      "achievement": "",
+      "img": "assets/img/3d/3d-06.png",
+      "independent": true,
+      "badge": "Servicio independiente",
+      "services": [
+        "Sitios y aplicaciones web a medida",
+        "Automatización de procesos con n8n",
+        "Chatbots con IA para atención y ventas",
+        "Servicios en la nube con AWS"
+      ]
+    },
+    {
+      "role": "Fundador, JS Taller (servicio independiente)",
       "company": "JS Taller · Cali, Colombia",
-      "text": "Emprendimiento paralelo de prototipado rápido: diseño, impresión 3D y mecanizado a pequeña escala en CNC router (corte de acrílico y materiales técnicos) para soluciones personalizadas.",
-      "achievement": "Logro: productos personalizados en impresión 3D (ver tienda)."
+      "period": "2025 – Presente",
+      "text": "Servicio de prototipado rápido para productos personalizados.",
+      "achievement": "",
+      "img": "assets/img/3d/3d-11.png",
+      "independent": true,
+      "badge": "Servicio independiente",
+      "services": [
+        "Prototipado rápido de piezas",
+        "Diseño e impresión 3D (PLA, PETG)",
+        "Corte en CNC router (acrílico y materiales técnicos)",
+        "Productos personalizados a pequeña escala"
+      ]
     }
   ],
   "projects": [
     {
-      "icon": "☁️",
-      "title": "Motor Serverless en AWS e IA Generativa",
+      "icon": "ED",
+      "title": "Estancia de investigación en Cinvestav (CDMX)",
+      "meta": "2025 · Robótica y visión artificial",
+      "text": "Puse a punto un sistema de realidad aumentada y mixta con Oculus para teleoperar robots móviles, dentro de un proyecto de vehículos autónomos.",
+      "tags": [
+        "Robótica",
+        "Realidad aumentada",
+        "Oculus"
+      ],
+      "cv": true,
+      "impact": "",
+      "img": "assets/img/3d/3d-08.png"
+    },
+    {
+      "icon": "MS",
+      "title": "Motor serverless en AWS con IA generativa",
       "meta": "AWS · Python · APIs · ETL",
-      "text": "Automatización de extremo a extremo para generación, procesamiento y publicación de contenido digital, optimizando recursos en la nube.",
+      "text": "Automatización de extremo a extremo para generar, procesar y publicar contenido, optimizando costos en la nube.",
       "tags": [
         "AWS",
         "Python",
@@ -102,145 +157,36 @@
         "ETL"
       ],
       "cv": true,
-      "impact": ""
+      "impact": "",
+      "img": "assets/img/3d/3d-12.png"
     },
     {
-      "icon": "🔧",
+      "icon": "MP",
       "title": "Mantenimiento predictivo con Machine Learning",
-      "meta": "Datos simulados",
-      "text": "Modelo de clasificación de severidad de fallas a partir de señales de maquinaria, con validación cruzada.",
-      "impact": "Severidad de fallas con 74 % de precisión sobre 720 señales simuladas.",
-      "tags": [
-        "Machine Learning",
-        "Clasificación",
-        "Python"
-      ],
-      "cv": true
-    },
-    {
-      "icon": "📊",
-      "title": "Dashboard de producción: OEE y Pareto",
-      "meta": "Datos simulados",
-      "text": "Tablero de OEE (disponibilidad, rendimiento y calidad) y análisis Pareto de paros para priorizar mejoras en la línea de producción.",
-      "impact": "Ejemplo con datos simulados: OEE de referencia de 70,8 %, con disponibilidad de 92,3 % y calidad de 94,0 %.",
+      "meta": "Python · Scikit-Learn",
+      "text": "Clasificación de severidad de fallas con validación cruzada.",
       "tags": [
         "Python",
-        "Dashboards",
-        "OEE",
-        "Pareto"
-      ]
-    },
-    {
-      "icon": "🥽",
-      "title": "Entornos inmersivos para la identificación de fobias",
-      "meta": "Trabajo de grado · Septiembre 2025",
-      "text": "Diseñé y programé entornos inmersivos en Unity para Meta Quest 2, enfocados en la identificación de fobias como el miedo al fuego y a las alturas.",
-      "impact": "Propuse un sistema de realidad virtual que analiza las reacciones del usuario ante estímulos controlados, para la evaluación de miedos y aplicaciones en salud mental.",
-      "tags": [
-        "Unity",
-        "Meta Quest 2",
-        "Realidad virtual"
-      ]
-    },
-    {
-      "icon": "🤖",
-      "title": "Control de robot móvil mediante realidad virtual",
-      "meta": "CINVESTAV, Ciudad de México · Febrero 2026",
-      "text": "Desarrollo de un sistema de control de robot móvil mediante realidad virtual, utilizando Unity y Meta Quest 2, en el Área de Control Automático del CINVESTAV.",
-      "impact": "Integración de comunicación serial, sensores IMU y LIDAR, modelado 3D y control del robot desde el entorno de realidad virtual.",
-      "tags": [
-        "Unity",
-        "C#",
-        "ROS",
-        "Meta Quest 2"
-      ]
-    },
-    {
-      "icon": "🔄",
-      "title": "Pipeline ETL automatizado end-to-end",
-      "meta": "MinTIC / Talento Tech · 2026",
-      "text": "Arquitectura de extracción, transformación y carga con Python, n8n y consumo de APIs REST para consolidar bases de datos centralizadas.",
-      "impact": "Eliminación del 100% de la digitación manual, con datos íntegros, estandarizados y confiables para el análisis ejecutivo.",
-      "tags": [
-        "Python",
-        "n8n",
-        "APIs REST",
-        "ETL"
+        "Scikit-Learn",
+        "Validación cruzada"
       ],
-      "link": ""
+      "cv": true,
+      "impact": "74 % de exactitud sobre 720 señales simuladas.",
+      "img": "assets/img/3d/3d-18.png"
     },
     {
-      "icon": "🦟",
+      "icon": "EE",
       "title": "ETL epidemiológico SIVIGILA 2018–2022",
-      "meta": "Dengue · IRAG · Tuberculosis",
-      "text": "Extracción y carga de datos multipágina (2018–2022) con dashboard web interactivo.",
-      "impact": "",
+      "meta": "Python · Excel · Medallion",
+      "text": "Pipeline de dengue, IRAG y tuberculosis publicado como dashboard web interactivo.",
       "tags": [
         "Python",
         "Excel",
-        "Medallón",
-        "Dashboard HTML"
+        "Medallion"
       ],
-      "link": "",
-      "cv": true
-    },
-    {
-      "icon": "📦",
-      "title": "Laboratorio ETL Kaismart Solutions",
-      "meta": "Universidad Autónoma de Occidente",
-      "text": "Integración de una tabla de ventas en MySQL (5.000 registros) con 50.000 eventos logísticos en Excel, unidos por identificador de pedido. Incluye análisis exploratorio, arquitectura medallón, 10 preguntas de negocio y ejecución automatizada con schedule.",
+      "cv": true,
       "impact": "",
-      "tags": [
-        "MySQL",
-        "Python",
-        "Excel",
-        "Medallón",
-        "Schedule"
-      ],
-      "link": ""
-    },
-    {
-      "icon": "🌐",
-      "title": "Portafolio web con arquitectura medallón",
-      "meta": "2026",
-      "text": "Sitio publicado en GitHub Pages con repositorio en capas Bronze/Silver/Gold, build automatizado en Python y despliegue continuo con GitHub Actions. Incluye herramientas propias: lector de HTML con vista previa segura, generador de enlaces de WhatsApp y formateador de JSON.",
-      "impact": "",
-      "tags": [
-        "HTML",
-        "CSS",
-        "JavaScript",
-        "Python",
-        "GitHub Actions"
-      ],
-      "link": "https://github.com/JSebasurb/Portafolio"
-    },
-    {
-      "icon": "📡",
-      "title": "Captura de datos en tiempo real y alertas (IoT industrial)",
-      "meta": "Proyectos de Ingeniería · 2022 – 2024",
-      "text": "Integración de sensores e instrumentación industrial para ingesta de datos en tiempo real, validación automática de variables operativas críticas y generación oportuna de alertas de control.",
-      "impact": "",
-      "tags": [
-        "IoT",
-        "Sensores",
-        "Alertas",
-        "Tiempo real"
-      ],
-      "link": ""
-    },
-    {
-      "icon": "🧊",
-      "title": "Taller 3D y servicios de automatización",
-      "meta": "Emprendimiento",
-      "text": "Productos personalizados (llaveros y estuches estampados, impresión 3D) y servicios de automatización con n8n, contenido con IA e ingeniería industrial, con diseñador de productos conectado a WhatsApp.",
-      "impact": "",
-      "tags": [
-        "Impresión 3D",
-        "n8n",
-        "IA",
-        "WhatsApp"
-      ],
-      "link": ""
+      "img": "assets/img/3d/3d-09.png"
     }
   ],
   "education": [
@@ -256,7 +202,7 @@
       "text": ""
     },
     {
-      "title": "Ruta Data Engineer",
+      "title": "Ruta de Carrera Data Engineer",
       "meta": "Platzi · 2026",
       "text": "",
       "url": "https://platzi.com/@JUAN_SEBASTIAN_SANCHEZ_URBANO/"
@@ -299,8 +245,16 @@
       "meta": "Platzi English Academy · 2025",
       "text": "",
       "url": "https://platzi.com/@JUAN_SEBASTIAN_SANCHEZ_URBANO/"
+    },
+    {
+      "title": "Ruta de Ventas y Experiencia del Cliente",
+      "meta": "Platzi · 2026",
+      "text": "",
+      "url": "https://platzi.com/p/JUAN_SEBASTIAN_SANCHEZ_URBANO/ruta/30186-ventas-y-experiencia-del-cliente/diploma/detalle/"
     }
   ],
   "youtube": "https://www.youtube.com/@akazuia",
-  "focus": "Me interesa que la tecnología se entienda. Diseño herramientas de aprendizaje, como una academia técnica, juegos de agilidad mental y un reto de entrevista, y explico lo que no es obvio para que cada decisión tenga sentido para quien la toma."
+  "focus": "Creo que la tecnología solo sirve si se entiende. Me gusta crear herramientas que enseñan y explicar lo complejo con claridad.",
+  "intro": "Ingeniero en Automática Industrial con maestría en curso en Ciencia de Datos e IA. Llevo soluciones de datos e IA hasta el cliente: diagnóstico, diseño, implementación y adopción.",
+  "quote": "Una solución que nadie entiende, nadie la usa."
 }

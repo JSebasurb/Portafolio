@@ -296,7 +296,7 @@
         removeTask(a.id); data.apps=data.apps.filter(function(x){return x.id!==a.id;}); if(save()) render();
       });
       var vencido=a.seguimiento&&a.seguimiento<=hoyS&&ACTIVOS.indexOf(a.estado)>=0;
-      var seguimientoTxt=a.seguimiento?(vencido?L('⚠ Seguimiento pendiente: ','⚠ Follow-up due: ')+a.seguimiento:L('Seguimiento: ','Follow-up: ')+a.seguimiento):L('Sin fecha de seguimiento','No follow-up date');
+      var seguimientoTxt=a.seguimiento?(vencido?L(' Seguimiento pendiente: ',' Follow-up due: ')+a.seguimiento:L('Seguimiento: ','Follow-up: ')+a.seguimiento):L('Sin fecha de seguimiento','No follow-up date');
       list.appendChild(el('article',{class:'cvcard'+(vencido?' cvdue':'')},[
         el('div',{class:'cvhead'},[el('b',{text:a.empresa+' — '+a.cargo}),el('span',{class:'etlmuted',text:L('Postulada: ','Applied: ')+(a.fecha||'')})]),
         el('p',{class:'etlmuted',text:L('CV enviado: ','CV sent: ')+(ver?verLabel(ver):L('no registrado','not recorded'))}),

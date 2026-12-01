@@ -78,7 +78,7 @@
       '<div><span>' + T('Disponibilidad') + '</span><b>' + pct(t.disponibilidad) + '</b></div>' +
       '<div><span>' + T('Piezas') + '</span><b>' + num(t.piezas) + '</b></div></div>';
     var mt = '<div class="etltbl"><table><thead><tr><th>' + T('Máquina') + '</th><th>OEE</th><th>' + T('Calidad') + '</th><th>' + T('Disponibilidad') + '</th><th>' + T('Ciclo prom. (s)') + '</th><th>' + T('Paro (min)') + '</th></tr></thead><tbody>' +
-      a.maquinas.map(function (m) { var c = m === cu ? ' class="pmdiag"' : ''; return '<tr><td' + c + '>' + esc(m.nombre) + (m === cu ? ' ⚠' : '') + '</td><td>' + pct(m.oee) + '</td><td>' + pct(m.calidad) + '</td><td>' + pct(m.disponibilidad) + '</td><td>' + m.ciclo.toFixed(1) + '</td><td>' + num(m.paro) + '</td></tr>'; }).join('') + '</tbody></table></div>';
+      a.maquinas.map(function (m) { var c = m === cu ? ' class="pmdiag"' : ''; return '<tr><td' + c + '>' + esc(m.nombre) + (m === cu ? ' ' : '') + '</td><td>' + pct(m.oee) + '</td><td>' + pct(m.calidad) + '</td><td>' + pct(m.disponibilidad) + '</td><td>' + m.ciclo.toFixed(1) + '</td><td>' + num(m.paro) + '</td></tr>'; }).join('') + '</tbody></table></div>';
     var mx = Math.max.apply(null, a.pareto.map(function (p) { return p.n; })) || 1, W = 360, L = 90, rh = 30;
     var par = '<svg viewBox="0 0 ' + W + ' ' + (a.pareto.length * rh + 6) + '" class="cvsvg" role="img" aria-label="Pareto de defectos">' + a.pareto.map(function (p, i) {
       var w = Math.max(2, (W - L - 60) * p.n / mx), y = i * rh + 6;
@@ -90,7 +90,7 @@
       '<text x="10" y="' + (TH - 4) + '" class="cvval">' + esc(tr[0].fecha) + '</text><text x="' + (TW - 10) + '" y="' + (TH - 4) + '" text-anchor="end" class="cvval">' + esc(tr[tr.length - 1].fecha) + '</text>' +
       '<text x="10" y="14" class="cvval">' + T('Máx') + ' ' + pct(tmax) + '</text></svg>';
     $('pdOut').innerHTML = kpi +
-      '<p class="pmres" style="margin:14px 0">⚠ <b>' + T('Cuello de botella') + ': ' + esc(cu.nombre) + '</b> — ' + T('ciclo promedio más alto') + ' (' + cu.ciclo.toFixed(1) + ' s). ' + T('Con más paro acumulado, se ve primero en el OEE.') + '</p>' +
+      '<p class="pmres" style="margin:14px 0"> <b>' + T('Cuello de botella') + ': ' + esc(cu.nombre) + '</b> — ' + T('ciclo promedio más alto') + ' (' + cu.ciclo.toFixed(1) + ' s). ' + T('Con más paro acumulado, se ve primero en el OEE.') + '</p>' +
       '<h3 class="cvh">' + T('Por máquina') + '</h3>' + mt +
       '<div class="pmgrid" style="margin-top:14px"><div><h3 class="cvh">' + T('Defectos (Pareto)') + '</h3><div class="cvchart">' + par + '</div></div>' +
       '<div><h3 class="cvh">' + T('Tasa de defectos por día') + '</h3><div class="cvchart">' + trend + '</div></div></div>' +

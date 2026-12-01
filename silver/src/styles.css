@@ -907,3 +907,54 @@ fieldset.cvsec legend{font-weight:700;font-size:.9rem;padding:0 6px;color:var(--
 .cvdlg-f{display:flex;justify-content:flex-end;gap:8px;margin-top:12px}
 .cvdlg-f button{background:var(--blue);color:#fff;border:0;border-radius:999px;padding:10px 16px;font:inherit;font-weight:600;cursor:pointer}
 .cvdlg-f button.ghost{background:transparent;color:var(--text);border:1px solid var(--line)}
+
+/* Tarjetas oscuras: el título también en claro */
+.dark h3{color:#f5f5f7}
+.ico{font-weight:700;font-size:1rem;letter-spacing:.02em;color:var(--blue)}
+
+/* ---------- Redes sociales ---------- */
+.socials{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin:34px auto 0;max-width:900px;padding:0 16px}
+.soc{display:inline-flex;align-items:center;gap:8px;padding:8px 14px 8px 8px;border-radius:999px;background:var(--soft);border:1px solid var(--line);color:var(--text);text-decoration:none;font-size:.9rem;font-weight:600;transition:transform .2s ease,box-shadow .2s ease}
+.soc svg{width:24px;height:24px;flex:none}
+.soc:hover{transform:translateY(-2px);box-shadow:var(--shadow)}
+.soc:focus-visible{outline:2px solid var(--blue);outline-offset:3px}
+/* ---------- Diseño: acentos y encabezado ---------- */
+.hero{position:relative;isolation:isolate}
+.hero::before{content:"";position:absolute;left:50%;top:-40px;transform:translateX(-50%);width:min(900px,120%);height:360px;background:radial-gradient(closest-side,rgba(10,132,255,.14),transparent 70%);z-index:-1;pointer-events:none}
+h2{position:relative}
+h2::after{content:"";display:block;width:48px;height:3px;margin:14px auto 0;border-radius:3px;background:linear-gradient(90deg,var(--blue),#bf5af2)}
+.sub{margin-bottom:34px}
+footer{padding-top:28px}
+
+/* Iconos de IA: negro en claro, blanco en oscuro */
+.ico img{display:block;width:30px;height:30px}
+:root[data-theme="dark"] .ico img,.dark .ico img{filter:invert(1)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .ico img{filter:invert(1)}}
+.soc img{width:24px;height:24px;border-radius:6px;flex:none}
+
+/* ---------- Tarjeta de perfil ---------- */
+.cv-sum{position:relative;background:var(--soft);border:1px solid var(--line);border-radius:22px;padding:22px 24px 20px 28px;max-width:760px;margin:0 auto 28px;text-align:left}
+.cv-sum::before{content:"";position:absolute;left:0;top:18px;bottom:18px;width:3px;border-radius:3px;background:linear-gradient(var(--blue),#bf5af2)}
+.cv-sum .eyebrow{margin:0 0 6px;font-size:.85rem;text-transform:uppercase;letter-spacing:.06em}
+.cv-sum p{margin:0 0 10px;line-height:1.5;font-size:1.02rem}
+.cv-sum p.enfoque{margin:0;color:var(--muted);font-size:.95rem}
+.cv-sum p.frase{margin:0 0 12px;font-weight:600;color:var(--blue);font-size:1.02rem}
+
+/* ---------- Iconos 3D, servicios independientes y acentos técnicos ---------- */
+.ico img.ico3d{filter:none!important;width:36px;height:36px;display:block;margin:auto}
+.tl-ico{float:right;width:40px;height:40px;margin:0 0 6px 12px;filter:none}
+.tl-item{position:relative;padding-left:4px}
+.tl-per{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.82rem;letter-spacing:.02em;color:var(--blue)}
+.badge-ind{display:inline-block;margin:4px 0 6px;padding:3px 10px;border-radius:999px;font-size:.72rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;background:linear-gradient(90deg,var(--blue),#bf5af2);color:#fff}
+ul.svc{list-style:none;margin:8px 0 10px;padding:0;display:grid;gap:6px}
+ul.svc li{position:relative;padding-left:18px;font-size:.95rem;color:var(--muted);line-height:1.4}
+ul.svc li::before{content:"";position:absolute;left:0;top:.55em;width:8px;height:8px;border-radius:2px;background:linear-gradient(135deg,var(--blue),#bf5af2)}
+.tile .ico{background:var(--surface);border:1px solid var(--line)}
+
+/* Miniaturas de proyecto con icono 3D: tamaño contenido y sombra suave */
+.pfb img.ico3d{width:58px;height:58px;max-width:58px;object-fit:contain;filter:drop-shadow(0 6px 14px rgba(0,0,0,.35));margin:auto}
+
+/* Imágenes: nunca se desbordan de su contenedor */
+img{max-width:100%}
+/* Mantener la proporción real de las fotos (los iconos ya fijan su tamaño en su propia regla) */
+img{height:auto}

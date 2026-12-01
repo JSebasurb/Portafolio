@@ -1,4 +1,4 @@
-# 🥈 Silver — Fuente limpia y estructurada
+#  Silver — Fuente limpia y estructurada
 
 Aquí se **trabaja**. Es el código fuente ordenado, separado por responsabilidad:
 

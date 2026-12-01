@@ -54,6 +54,7 @@ Los textos están en `scripts/print_card.py`. Regenera el PDF con:
     python scripts/smoke_test.py     # prueba de humo en navegador
     python scripts/visual_check.py   # cambios visuales inesperados
     python scripts/test_tools.py     # pruebas funcionales de las herramientas (préstamos, ruleta, contraseñas, tablero, QR)
+    python scripts/check_consistency.py  # cifras y datos de contacto iguales en el perfil, proyectos y CV
 
 Si la prueba visual marca cambios que sí querías, actualiza las líneas base:
 

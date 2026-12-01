@@ -3,15 +3,48 @@
   "currency": "COP",
   "urgent": 0.2,
   "tiers": [
-    {"min": 1, "off": 0},
-    {"min": 5, "off": 0.05},
-    {"min": 10, "off": 0.10},
-    {"min": 20, "off": 0.15}
+    {
+      "min": 1,
+      "off": 0
+    },
+    {
+      "min": 5,
+      "off": 0.05
+    },
+    {
+      "min": 10,
+      "off": 0.1
+    },
+    {
+      "min": 20,
+      "off": 0.15
+    }
   ],
   "products": [
-    {"id": "key", "unit": 8000, "name": "Llavero estampado", "name_en": "Printed keychain"},
-    {"id": "alu", "unit": 35000, "name": "Estuche en aluminio", "name_en": "Aluminum case"},
-    {"id": "glass", "unit": 40000, "name": "Estuche en vidrio", "name_en": "Glass case"},
-    {"id": "3d", "unit": 0, "quote": true, "name": "Impresión 3D (a cotizar)", "name_en": "3D printing (quote)"}
+    {
+      "id": "key",
+      "unit": 8000,
+      "name": "Llavero estampado",
+      "name_en": "Printed keychain"
+    },
+    {
+      "id": "alu",
+      "unit": 35000,
+      "name": "Estuche en aluminio",
+      "name_en": "Aluminum case"
+    },
+    {
+      "id": "glass",
+      "unit": 40000,
+      "name": "Estuche en vidrio",
+      "name_en": "Glass case"
+    },
+    {
+      "id": "3d",
+      "unit": 0,
+      "quote": true,
+      "name": "Impresión 3D (a cotizar)",
+      "name_en": "3D printing (quote)"
+    }
   ]
 }

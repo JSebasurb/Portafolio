@@ -4,20 +4,20 @@
     "area": "Ingeniería y automatización",
     "name": "Automatización industrial · base",
     "desc": "Base para cargos de ingeniería y automatización: PLC, CNC, robótica, IoT y procesos de planta.",
-    "sha1": "922b6233367d0230a3c121343da345ed45a46dab"
+    "sha1": "4dd7d97f25d3084bcd7d931484f3f3cd5e472860"
   },
   {
     "file": "cv-base-marketing-ventas.pdf",
     "area": "Ventas y marketing digital",
     "name": "Ventas consultivas · base",
     "desc": "Base para cargos comerciales y de soluciones digitales: ventas consultivas, canal web con chatbot y servicios.",
-    "sha1": "6d5b4748786a6f84c13f8778f99d34c6119f5680"
+    "sha1": "94b5433392b143736e4dc3c5f045011738c2fe1e"
   },
   {
     "file": "cv-base-datos-ia.pdf",
     "area": "Datos e IA",
     "name": "Machine Learning y datos · base",
     "desc": "Base para ciencia de datos e IA: Machine Learning, ETL, AWS y dashboards.",
-    "sha1": "418a6cb83c26692b7d0c6ddea1deebee0895507d"
+    "sha1": "98b062d275f0302abd63b4c15293ae6a7b77c239"
   }
 ]

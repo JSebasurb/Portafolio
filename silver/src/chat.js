@@ -8,7 +8,7 @@
 
   /* ---- interfaz ---- */
   var launcher = el('button', 'chat-btn'); launcher.type = 'button';
-  launcher.setAttribute('aria-label', T('Abrir asistente virtual')); launcher.append('🤖 ', el('span', '', T('Asistente')));
+  launcher.setAttribute('aria-label', T('Abrir asistente virtual')); launcher.append(' ', el('span', '', T('Asistente')));
   var panel = el('section', 'chat'); panel.hidden = true; panel.setAttribute('aria-label', KB.name);
   var head = el('div', 'chat-h'), title = el('div'), close = el('button', 'chat-x', '✕');
   title.append(el('b', '', KB.name), el('small', '', CFG.chat ? T('Con inteligencia artificial') : T('Respuestas automáticas')));

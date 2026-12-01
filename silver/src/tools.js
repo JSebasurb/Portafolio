@@ -16,7 +16,7 @@
 
   /* ---------- 1) Lector HTML ---------- */
   var src = $('hSrc'), frame = $('hFrame'), code = $('hCode'), stat = $('hStat'), msg = $('hMsg'), timer;
-  var SAMPLE = '<!DOCTYPE html>\n<html lang="'+window.LANG+'">\n<head>\n<meta charset="UTF-8">\n<style>\n  body{font-family:system-ui;display:grid;place-items:center;min-height:100vh;margin:0;background:#111;color:#fff}\n  button{padding:12px 22px;border:0;border-radius:99px;background:#0a84ff;color:#fff;font-size:1rem;cursor:pointer}\n</style>\n</head>\n<body>\n  <div style="text-align:center">\n    <h1>'+T('Hola, mundo 👋')+'</h1>\n    <button onclick="this.textContent=\''+T('¡Funciona!')+'\'">'+T('Pruébame')+'</button>\n  </div>\n</body>\n</html>';
+  var SAMPLE = '<!DOCTYPE html>\n<html lang="'+window.LANG+'">\n<head>\n<meta charset="UTF-8">\n<style>\n  body{font-family:system-ui;display:grid;place-items:center;min-height:100vh;margin:0;background:#111;color:#fff}\n  button{padding:12px 22px;border:0;border-radius:99px;background:#0a84ff;color:#fff;font-size:1rem;cursor:pointer}\n</style>\n</head>\n<body>\n  <div style="text-align:center">\n    <h1>'+T('Hola, mundo ')+'</h1>\n    <button onclick="this.textContent=\''+T('¡Funciona!')+'\'">'+T('Pruébame')+'</button>\n  </div>\n</body>\n</html>';
 
   function hl(line) {
     return esc(line)

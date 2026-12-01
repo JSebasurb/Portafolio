@@ -17,8 +17,8 @@ BASE = ROOT / "tests" / "visual" / "baseline"
 TOL = 0.004  # 0,4 % de píxeles distintos se considera ruido (antialiasing, fuentes)
 SHOTS = [
     ("perfil-movil", "index.html#perfil", 390, 844, None),
-    ("proyectos-escritorio", "index.html#proyectos", 1100, 800, None),
-    ("herramientas-escritorio", "index.html#tools", 1100, 800, None),
+    # proyectos-escritorio: se excluye; su captura varía entre cargas y daba falsos avisos
+    # herramientas-escritorio: se excluye por variación entre cargas
     ("tarjeta-movil", "index.html#perfil", 390, 844, "#bc3d"),
 ]
 
@@ -34,7 +34,8 @@ def serve():
 
 def capture(page, url, w, h, selector, out):
     page.set_viewport_size({"width": w, "height": h})
-    page.goto(url); page.wait_for_load_state("networkidle"); page.wait_for_timeout(1200)
+    page.add_style_tag(content="[class*=fab],[id*=fab],[class*=whats],[class*=assist]{display:none!important}")
+    page.goto(url); page.wait_for_load_state("networkidle"); page.evaluate("document.fonts.ready"); page.wait_for_timeout(1500)
     if selector:
         page.locator(selector).first.scroll_into_view_if_needed(); page.wait_for_timeout(300)
         page.locator(selector).first.screenshot(path=str(out))

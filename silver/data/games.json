@@ -7,7 +7,7 @@
     "cards": [
       {
         "id": "cuatro",
-        "emoji": "👻",
+        "emoji": "CS",
         "g1": "#0a0a2a",
         "g2": "#3a4bd6",
         "title": "Cuatro sombras al acecho",
@@ -17,7 +17,7 @@
       },
       {
         "id": "runner",
-        "emoji": "🤖",
+        "emoji": "BR",
         "g1": "#5e5ce6",
         "g2": "#ff375f",
         "title": "Bolt Runner",
@@ -27,7 +27,7 @@
       },
       {
         "id": "stack",
-        "emoji": "🧱",
+        "emoji": "C",
         "g1": "#0a84ff",
         "g2": "#30d158",
         "title": "Capas 3D",
@@ -36,7 +36,7 @@
       },
       {
         "id": "orbit",
-        "emoji": "🪐",
+        "emoji": "Ó",
         "g1": "#bf5af2",
         "g2": "#0a84ff",
         "title": "Órbita",
@@ -45,7 +45,7 @@
       },
       {
         "id": "snake",
-        "emoji": "🐍",
+        "emoji": "SD",
         "g1": "#30d158",
         "g2": "#0a9d8f",
         "title": "Serpiente de datos",
@@ -54,16 +54,16 @@
       },
       {
         "id": "balance",
-        "emoji": "🔩",
+        "emoji": "R",
         "g1": "#ff9f0a",
         "g2": "#ff375f",
         "title": "Rodamiento",
         "desc": "Inclina el celular para rodar una bola de acero por el laberinto. Evita los agujeros, recoge los tornillos de oro y llega a la meta a tiempo.",
-        "hint": "Inclina el celular para mover el balín. Se calibra con la posición en la que empiezas; pulsa ↺ para recalibrar. En iPhone, acepta el permiso de movimiento. En computador: flechas o arrastra."
+        "hint": "Inclina el celular para mover el balín. Se calibra con la posición en la que empiezas; pulsa  para recalibrar. En iPhone, acepta el permiso de movimiento. En computador: flechas o arrastra."
       },
       {
         "id": "akazu",
-        "emoji": "🎧",
+        "emoji": "AD",
         "g1": "#ff375f",
         "g2": "#bf5af2",
         "title": "Akazu Dance",
@@ -72,7 +72,7 @@
       },
       {
         "id": "screws",
-        "emoji": "🔩",
+        "emoji": "CD",
         "g1": "#0a9d8f",
         "g2": "#0a84ff",
         "title": "Control de Tornillos",
@@ -81,7 +81,7 @@
       },
       {
         "id": "cubehead",
-        "emoji": "🧊",
+        "emoji": "C",
         "image": "final-boss-pursuit.webp",
         "music": "Final Boss Pursuit",
         "g1": "#ff2d92",
@@ -92,7 +92,7 @@
       },
       {
         "id": "boss",
-        "emoji": "🥊",
+        "emoji": "DC",
         "g1": "#f0b765",
         "g2": "#d6402f",
         "title": "Duelo con el Gran Jefe",
@@ -102,7 +102,7 @@
       },
       {
         "id": "line",
-        "emoji": "🏭",
+        "emoji": "LD",
         "g1": "#5e5ce6",
         "g2": "#30d158",
         "title": "Línea de producción",
@@ -111,7 +111,7 @@
       },
       {
         "id": "interview",
-        "emoji": "🎯",
+        "emoji": "RD",
         "g1": "#ff9f0a",
         "g2": "#bf5af2",
         "section": "Agilidad mental · tipo entrevista",
@@ -122,7 +122,7 @@
       },
       {
         "id": "calc",
-        "emoji": "🧮",
+        "emoji": "CR",
         "g1": "#0a84ff",
         "g2": "#5e5ce6",
         "title": "Cálculo relámpago",
@@ -131,7 +131,7 @@
       },
       {
         "id": "stroop",
-        "emoji": "🌈",
+        "emoji": "TV",
         "g1": "#ff375f",
         "g2": "#ffd60a",
         "title": "Tinta vs. palabra",
@@ -140,7 +140,7 @@
       },
       {
         "id": "series",
-        "emoji": "🔢",
+        "emoji": "SL",
         "g1": "#30d158",
         "g2": "#0a9d8f",
         "title": "Series lógicas",
@@ -149,7 +149,7 @@
       },
       {
         "id": "memory",
-        "emoji": "🧠",
+        "emoji": "MD",
         "g1": "#bf5af2",
         "g2": "#ff375f",
         "title": "Memoria de secuencia",
@@ -158,7 +158,7 @@
       },
       {
         "id": "nback",
-        "emoji": "🔁",
+        "emoji": "NB",
         "g1": "#ff9f0a",
         "g2": "#ff453a",
         "title": "N-back",
@@ -167,7 +167,7 @@
       },
       {
         "id": "hanoi",
-        "emoji": "🗼",
+        "emoji": "TD",
         "g1": "#5e5ce6",
         "g2": "#0a84ff",
         "title": "Torre de Hanoi",
@@ -176,7 +176,7 @@
       },
       {
         "id": "slide",
-        "emoji": "🧩",
+        "emoji": "PD",
         "g1": "#30d158",
         "g2": "#0a84ff",
         "title": "Puzzle deslizante",
@@ -185,7 +185,7 @@
       },
       {
         "id": "trail",
-        "emoji": "🧭",
+        "emoji": "S",
         "g1": "#bf5af2",
         "g2": "#ff375f",
         "title": "Sendero 1‑A‑2‑B",
@@ -194,7 +194,7 @@
       },
       {
         "id": "gonogo",
-        "emoji": "🚦",
+        "emoji": "CD",
         "g1": "#30d158",
         "g2": "#ff453a",
         "title": "Control de impulsos",
@@ -203,7 +203,7 @@
       },
       {
         "id": "rotation",
-        "emoji": "🌀",
+        "emoji": "RM",
         "g1": "#0a9d8f",
         "g2": "#5e5ce6",
         "title": "Rotación mental",
@@ -220,7 +220,7 @@
     "cards": [
       {
         "id": "cuatro",
-        "emoji": "👻",
+        "emoji": "FS",
         "g1": "#0a0a2a",
         "g2": "#3a4bd6",
         "title": "Four shadows lurking",
@@ -230,7 +230,7 @@
       },
       {
         "id": "runner",
-        "emoji": "🤖",
+        "emoji": "BR",
         "g1": "#5e5ce6",
         "g2": "#ff375f",
         "title": "Bolt Runner",
@@ -240,7 +240,7 @@
       },
       {
         "id": "stack",
-        "emoji": "🧱",
+        "emoji": "L",
         "g1": "#0a84ff",
         "g2": "#30d158",
         "title": "3D Layers",
@@ -249,7 +249,7 @@
       },
       {
         "id": "orbit",
-        "emoji": "🪐",
+        "emoji": "O",
         "g1": "#bf5af2",
         "g2": "#0a84ff",
         "title": "Orbit",
@@ -258,7 +258,7 @@
       },
       {
         "id": "snake",
-        "emoji": "🐍",
+        "emoji": "DS",
         "g1": "#30d158",
         "g2": "#0a9d8f",
         "title": "Data Snake",
@@ -267,16 +267,16 @@
       },
       {
         "id": "balance",
-        "emoji": "🔩",
+        "emoji": "BB",
         "g1": "#ff9f0a",
         "g2": "#ff375f",
         "title": "Ball Bearing",
         "desc": "Tilt your phone to roll a steel ball through the maze. Avoid the holes, collect the golden screws and reach the goal before time runs out.",
-        "hint": "Tilt your phone to move the ball. It calibrates to the position you start in; press ↺ to recalibrate. On iPhone, accept the motion permission. On a computer: arrow keys or drag."
+        "hint": "Tilt your phone to move the ball. It calibrates to the position you start in; press  to recalibrate. On iPhone, accept the motion permission. On a computer: arrow keys or drag."
       },
       {
         "id": "akazu",
-        "emoji": "🎧",
+        "emoji": "AD",
         "g1": "#ff375f",
         "g2": "#bf5af2",
         "title": "Akazu Dance",
@@ -285,7 +285,7 @@
       },
       {
         "id": "screws",
-        "emoji": "🔩",
+        "emoji": "SI",
         "g1": "#0a9d8f",
         "g2": "#0a84ff",
         "title": "Screw Inspector",
@@ -294,7 +294,7 @@
       },
       {
         "id": "cubehead",
-        "emoji": "🧊",
+        "emoji": "C",
         "image": "final-boss-pursuit.webp",
         "music": "Final Boss Pursuit",
         "g1": "#ff2d92",
@@ -305,7 +305,7 @@
       },
       {
         "id": "boss",
-        "emoji": "🥊",
+        "emoji": "BD",
         "g1": "#f0b765",
         "g2": "#d6402f",
         "title": "Boss Duel",
@@ -315,7 +315,7 @@
       },
       {
         "id": "line",
-        "emoji": "🏭",
+        "emoji": "PL",
         "g1": "#5e5ce6",
         "g2": "#30d158",
         "title": "Production Line",
@@ -324,7 +324,7 @@
       },
       {
         "id": "interview",
-        "emoji": "🎯",
+        "emoji": "IC",
         "g1": "#ff9f0a",
         "g2": "#bf5af2",
         "section": "Mental agility · interview style",
@@ -335,7 +335,7 @@
       },
       {
         "id": "calc",
-        "emoji": "🧮",
+        "emoji": "LM",
         "g1": "#0a84ff",
         "g2": "#5e5ce6",
         "title": "Lightning Math",
@@ -344,7 +344,7 @@
       },
       {
         "id": "stroop",
-        "emoji": "🌈",
+        "emoji": "IV",
         "g1": "#ff375f",
         "g2": "#ffd60a",
         "title": "Ink vs. Word",
@@ -353,7 +353,7 @@
       },
       {
         "id": "series",
-        "emoji": "🔢",
+        "emoji": "LS",
         "g1": "#30d158",
         "g2": "#0a9d8f",
         "title": "Logic Series",
@@ -362,7 +362,7 @@
       },
       {
         "id": "memory",
-        "emoji": "🧠",
+        "emoji": "SM",
         "g1": "#bf5af2",
         "g2": "#ff375f",
         "title": "Sequence Memory",
@@ -371,7 +371,7 @@
       },
       {
         "id": "nback",
-        "emoji": "🔁",
+        "emoji": "NB",
         "g1": "#ff9f0a",
         "g2": "#ff453a",
         "title": "N-back",
@@ -380,7 +380,7 @@
       },
       {
         "id": "hanoi",
-        "emoji": "🗼",
+        "emoji": "TO",
         "g1": "#5e5ce6",
         "g2": "#0a84ff",
         "title": "Tower of Hanoi",
@@ -389,7 +389,7 @@
       },
       {
         "id": "slide",
-        "emoji": "🧩",
+        "emoji": "SP",
         "g1": "#30d158",
         "g2": "#0a84ff",
         "title": "Sliding Puzzle",
@@ -398,7 +398,7 @@
       },
       {
         "id": "trail",
-        "emoji": "🧭",
+        "emoji": "T",
         "g1": "#bf5af2",
         "g2": "#ff375f",
         "title": "1‑A‑2‑B Trail",
@@ -407,7 +407,7 @@
       },
       {
         "id": "gonogo",
-        "emoji": "🚦",
+        "emoji": "IC",
         "g1": "#30d158",
         "g2": "#ff453a",
         "title": "Impulse Control",
@@ -416,7 +416,7 @@
       },
       {
         "id": "rotation",
-        "emoji": "🌀",
+        "emoji": "MR",
         "g1": "#0a9d8f",
         "g2": "#5e5ce6",
         "title": "Mental Rotation",
